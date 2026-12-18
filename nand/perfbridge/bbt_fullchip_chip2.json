@@ -1,0 +1,499 @@
+{
+ "chip": "chip2",
+ "timing": {
+  "T": 5,
+  "RL": 5,
+  "RH": 5,
+  "WL": 5,
+  "WH": 5,
+  "SD": 5
+ },
+ "started": "2026-12-18 18:01:07",
+ "bbt": [
+  [
+   0,
+   4
+  ],
+  [
+   100,
+   3
+  ],
+  [
+   101,
+   3
+  ]
+ ],
+ "usable_blocks": 2045,
+ "phases": [
+  {
+   "name": "erase all logical blocks",
+   "units": 2048,
+   "wall_s": 7.4,
+   "active_s": 7.31,
+   "pct": {
+    "rb": 99.3,
+    "xfer": 0.0,
+    "ca": 0.0,
+    "ecc": 0.0,
+    "buf": 0.0,
+    "starve": 0.6,
+    "other": 0.0
+   },
+   "log": [],
+   "err_bits": 0,
+   "err_bytes": 0,
+   "pages_err": 0,
+   "page_err_max": 0,
+   "st_fail": 0,
+   "ecc_cw_corrected": 0,
+   "ecc_bits_corrected": 0,
+   "ecc_cw_uncorrectable": 0,
+   "ecc_pages_uncorrectable": 0,
+   "residual_bits": 0,
+   "residual_pages": 0,
+   "map_stop": 1,
+   "chk_bytes": 0,
+   "din_bytes": 0,
+   "tR": {
+    "n": 0,
+    "avg_us": null,
+    "max_us": null,
+    "min_us": null
+   },
+   "tPROG": {
+    "n": 0,
+    "avg_us": null,
+    "max_us": null,
+    "min_us": null
+   },
+   "tBERS": {
+    "n": 2045,
+    "avg_us": 3570.2202738386304,
+    "max_us": 4568.31,
+    "min_us": 3486.92
+   },
+   "user_MBps": null
+  },
+  {
+   "name": "program all logical (ECC+scr)",
+   "units": 130880,
+   "wall_s": 132.8,
+   "active_s": 132.4,
+   "pct": {
+    "rb": 47.8,
+    "xfer": 42.9,
+    "ca": 0.2,
+    "ecc": 4.3,
+    "buf": 4.3,
+    "starve": 0.2,
+    "other": 0.3
+   },
+   "log": [],
+   "err_bits": 0,
+   "err_bytes": 0,
+   "pages_err": 0,
+   "page_err_max": 0,
+   "st_fail": 0,
+   "ecc_cw_corrected": 0,
+   "ecc_bits_corrected": 0,
+   "ecc_cw_uncorrectable": 0,
+   "ecc_pages_uncorrectable": 0,
+   "residual_bits": 0,
+   "residual_pages": 0,
+   "map_stop": 0,
+   "chk_bytes": 0,
+   "din_bytes": 569589760,
+   "tR": {
+    "n": 0,
+    "avg_us": null,
+    "max_us": null,
+    "min_us": null
+   },
+   "tPROG": {
+    "n": 130880,
+    "avg_us": 485.1931002444988,
+    "max_us": 588.56,
+    "min_us": 418.62
+   },
+   "tBERS": {
+    "n": 0,
+    "avg_us": null,
+    "max_us": null,
+    "min_us": null
+   },
+   "user_MBps": 4.049
+  },
+  {
+   "name": "read-check all logical (ECC+scr)",
+   "units": 130880,
+   "wall_s": 77.8,
+   "active_s": 77.43,
+   "pct": {
+    "rb": 4.0,
+    "xfer": 73.2,
+    "ca": 0.2,
+    "ecc": 7.3,
+    "buf": 14.7,
+    "starve": 0.4,
+    "other": 0.1
+   },
+   "log": [
+    {
+     "row": 4739,
+     "block": 74,
+     "page": 3,
+     "kind": "raw_bit_errors",
+     "value": 1
+    },
+    {
+     "row": 4743,
+     "block": 74,
+     "page": 7,
+     "kind": "raw_bit_errors",
+     "value": 1
+    },
+    {
+     "row": 4747,
+     "block": 74,
+     "page": 11,
+     "kind": "raw_bit_errors",
+     "value": 1
+    },
+    {
+     "row": 4751,
+     "block": 74,
+     "page": 15,
+     "kind": "raw_bit_errors",
+     "value": 1
+    },
+    {
+     "row": 4752,
+     "block": 74,
+     "page": 16,
+     "kind": "raw_bit_errors",
+     "value": 1
+    },
+    {
+     "row": 4754,
+     "block": 74,
+     "page": 18,
+     "kind": "raw_bit_errors",
+     "value": 1
+    },
+    {
+     "row": 4755,
+     "block": 74,
+     "page": 19,
+     "kind": "raw_bit_errors",
+     "value": 1
+    },
+    {
+     "row": 4756,
+     "block": 74,
+     "page": 20,
+     "kind": "raw_bit_errors",
+     "value": 1
+    },
+    {
+     "row": 4758,
+     "block": 74,
+     "page": 22,
+     "kind": "raw_bit_errors",
+     "value": 1
+    },
+    {
+     "row": 4759,
+     "block": 74,
+     "page": 23,
+     "kind": "raw_bit_errors",
+     "value": 1
+    },
+    {
+     "row": 4760,
+     "block": 74,
+     "page": 24,
+     "kind": "raw_bit_errors",
+     "value": 1
+    },
+    {
+     "row": 4762,
+     "block": 74,
+     "page": 26,
+     "kind": "raw_bit_errors",
+     "value": 1
+    },
+    {
+     "row": 4763,
+     "block": 74,
+     "page": 27,
+     "kind": "raw_bit_errors",
+     "value": 1
+    },
+    {
+     "row": 4764,
+     "block": 74,
+     "page": 28,
+     "kind": "raw_bit_errors",
+     "value": 1
+    },
+    {
+     "row": 4766,
+     "block": 74,
+     "page": 30,
+     "kind": "raw_bit_errors",
+     "value": 1
+    },
+    {
+     "row": 4767,
+     "block": 74,
+     "page": 31,
+     "kind": "raw_bit_errors",
+     "value": 1
+    },
+    {
+     "row": 4768,
+     "block": 74,
+     "page": 32,
+     "kind": "raw_bit_errors",
+     "value": 1
+    },
+    {
+     "row": 4772,
+     "block": 74,
+     "page": 36,
+     "kind": "raw_bit_errors",
+     "value": 1
+    },
+    {
+     "row": 4776,
+     "block": 74,
+     "page": 40,
+     "kind": "raw_bit_errors",
+     "value": 1
+    },
+    {
+     "row": 4780,
+     "block": 74,
+     "page": 44,
+     "kind": "raw_bit_errors",
+     "value": 1
+    },
+    {
+     "row": 4787,
+     "block": 74,
+     "page": 51,
+     "kind": "raw_bit_errors",
+     "value": 1
+    },
+    {
+     "row": 4791,
+     "block": 74,
+     "page": 55,
+     "kind": "raw_bit_errors",
+     "value": 1
+    },
+    {
+     "row": 4795,
+     "block": 74,
+     "page": 59,
+     "kind": "raw_bit_errors",
+     "value": 1
+    },
+    {
+     "row": 4799,
+     "block": 74,
+     "page": 63,
+     "kind": "raw_bit_errors",
+     "value": 1
+    },
+    {
+     "row": 33859,
+     "block": 529,
+     "page": 3,
+     "kind": "raw_bit_errors",
+     "value": 1
+    },
+    {
+     "row": 40953,
+     "block": 639,
+     "page": 57,
+     "kind": "raw_bit_errors",
+     "value": 1
+    },
+    {
+     "row": 41203,
+     "block": 643,
+     "page": 51,
+     "kind": "raw_bit_errors",
+     "value": 1
+    },
+    {
+     "row": 41205,
+     "block": 643,
+     "page": 53,
+     "kind": "raw_bit_errors",
+     "value": 1
+    },
+    {
+     "row": 51252,
+     "block": 800,
+     "page": 52,
+     "kind": "raw_bit_errors",
+     "value": 1
+    },
+    {
+     "row": 51254,
+     "block": 800,
+     "page": 54,
+     "kind": "raw_bit_errors",
+     "value": 1
+    },
+    {
+     "row": 55470,
+     "block": 866,
+     "page": 46,
+     "kind": "raw_bit_errors",
+     "value": 1
+    },
+    {
+     "row": 75942,
+     "block": 1186,
+     "page": 38,
+     "kind": "raw_bit_errors",
+     "value": 1
+    },
+    {
+     "row": 88462,
+     "block": 1382,
+     "page": 14,
+     "kind": "raw_bit_errors",
+     "value": 1
+    },
+    {
+     "row": 112448,
+     "block": 1757,
+     "page": 0,
+     "kind": "raw_bit_errors",
+     "value": 1
+    },
+    {
+     "row": 112712,
+     "block": 1761,
+     "page": 8,
+     "kind": "raw_bit_errors",
+     "value": 1
+    },
+    {
+     "row": 112713,
+     "block": 1761,
+     "page": 9,
+     "kind": "raw_bit_errors",
+     "value": 1
+    }
+   ],
+   "err_bits": 36,
+   "err_bytes": 36,
+   "pages_err": 36,
+   "page_err_max": 1,
+   "st_fail": 0,
+   "ecc_cw_corrected": 36,
+   "ecc_bits_corrected": 36,
+   "ecc_cw_uncorrectable": 0,
+   "ecc_pages_uncorrectable": 0,
+   "residual_bits": 0,
+   "residual_pages": 0,
+   "map_stop": 0,
+   "chk_bytes": 555978240,
+   "din_bytes": 0,
+   "tR": {
+    "n": 130880,
+    "avg_us": 23.93889417787286,
+    "max_us": 23.95,
+    "min_us": 23.92
+   },
+   "tPROG": {
+    "n": 0,
+    "avg_us": null,
+    "max_us": null,
+    "min_us": null
+   },
+   "tBERS": {
+    "n": 0,
+    "avg_us": null,
+    "max_us": null,
+    "min_us": null
+   },
+   "user_MBps": 6.924
+  },
+  {
+   "name": "final erase all logical",
+   "units": 2048,
+   "wall_s": 7.5,
+   "active_s": 7.4,
+   "pct": {
+    "rb": 99.5,
+    "xfer": 0.0,
+    "ca": 0.0,
+    "ecc": 0.0,
+    "buf": 0.0,
+    "starve": 0.4,
+    "other": 0.0
+   },
+   "log": [],
+   "err_bits": 0,
+   "err_bytes": 0,
+   "pages_err": 0,
+   "page_err_max": 0,
+   "st_fail": 0,
+   "ecc_cw_corrected": 0,
+   "ecc_bits_corrected": 0,
+   "ecc_cw_uncorrectable": 0,
+   "ecc_pages_uncorrectable": 0,
+   "residual_bits": 0,
+   "residual_pages": 0,
+   "map_stop": 1,
+   "chk_bytes": 0,
+   "din_bytes": 0,
+   "tR": {
+    "n": 0,
+    "avg_us": null,
+    "max_us": null,
+    "min_us": null
+   },
+   "tPROG": {
+    "n": 0,
+    "avg_us": null,
+    "max_us": null,
+    "min_us": null
+   },
+   "tBERS": {
+    "n": 2045,
+    "avg_us": 3614.387985330073,
+    "max_us": 4568.95,
+    "min_us": 3487.7
+   },
+   "user_MBps": null
+  }
+ ],
+ "bbt_stored_ok": true,
+ "retired_bitdiff_before_after": {
+  "100": [
+   6,
+   1,
+   9
+  ],
+  "101": [
+   4,
+   2,
+   8
+  ]
+ },
+ "after": {
+  "bbt_intact": true,
+  "retired_unchanged": {
+   "100": true,
+   "101": true
+  }
+ },
+ "finished": "2026-12-18 18:04:54"
+}

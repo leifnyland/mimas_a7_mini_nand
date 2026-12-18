@@ -1,0 +1,17 @@
+bad-block table: [(0, 4), (100, 3), (101, 3)] -> 2045 usable blocks
+table stored in block 0 pages 0/1, read back + CRC: OK
+map loaded: logical 0..2044 -> physical (skipping [0, 100, 101])
+  erase all logical blocks             2048/2048    7.3s
+  -> 7.3s active, user data None MB/s, time%: {'rb': 99.3, 'xfer': 0.0, 'ca': 0.0, 'ecc': 0.0, 'buf': 0.0, 'starve': 0.6, 'other': 0.0}
+     raw err_bits 0 in 0 pages | ECC: 0 codewords corrected (0 bits), 0 uncorrectable | residual 0 | st_fail 0 | map stopped at end of valid list
+  program all logical (ECC+scr)       16383/130880   16.6s  program all logical (ECC+scr)       32766/130880   33.2s  program all logical (ECC+scr)       49149/130880   49.8s  program all logical (ECC+scr)       65532/130880   66.4s  program all logical (ECC+scr)       81915/130880   83.0s  program all logical (ECC+scr)       98298/130880   99.6s  program all logical (ECC+scr)      114681/130880  116.3s  program all logical (ECC+scr)      130880/130880  132.7s
+  -> 132.4s active, user data 4.049 MB/s, time%: {'rb': 47.8, 'xfer': 42.9, 'ca': 0.2, 'ecc': 4.3, 'buf': 4.3, 'starve': 0.2, 'other': 0.3}
+     raw err_bits 0 in 0 pages | ECC: 0 codewords corrected (0 bits), 0 uncorrectable | residual 0 | st_fail 0
+  read-check all logical (ECC+scr)    16383/130880    9.7s  read-check all logical (ECC+scr)    32766/130880   19.5s  read-check all logical (ECC+scr)    49149/130880   29.2s  read-check all logical (ECC+scr)    65532/130880   38.9s  read-check all logical (ECC+scr)    81915/130880   48.6s  read-check all logical (ECC+scr)    98298/130880   58.4s  read-check all logical (ECC+scr)   114681/130880   68.1s  read-check all logical (ECC+scr)   130880/130880   77.8s
+  -> 77.4s active, user data 6.924 MB/s, time%: {'rb': 4.0, 'xfer': 73.2, 'ca': 0.2, 'ecc': 7.3, 'buf': 14.7, 'starve': 0.4, 'other': 0.1}
+     raw err_bits 36 in 36 pages | ECC: 36 codewords corrected (36 bits), 0 uncorrectable | residual 0 | st_fail 0
+after mapped run: table intact True, retired blocks unchanged {100: True, 101: True}
+  final erase all logical              2048/2048    7.4s
+  -> 7.4s active, user data None MB/s, time%: {'rb': 99.5, 'xfer': 0.0, 'ca': 0.0, 'ecc': 0.0, 'buf': 0.0, 'starve': 0.4, 'other': 0.0}
+     raw err_bits 0 in 0 pages | ECC: 0 codewords corrected (0 bits), 0 uncorrectable | residual 0 | st_fail 0 | map stopped at end of valid list
+saved /Users/massin/Desktop/massin_repos/mimas_a7_nand/nand/perfbridge/bbt_fullchip_chip2.json

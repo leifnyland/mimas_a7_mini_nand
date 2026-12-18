@@ -25,6 +25,7 @@ from perfctl import NandPerf, NandError, M_ERASE, M_PROG, M_READ, CLK_HZ, PS, PP
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 FAST = dict(T=4, RL=2, RH=3, WL=2, WH=1, SD=3)
+SAFE = dict(T=5, RL=5, RH=5, WL=5, WH=5, SD=5)   # 100 ns: use where the wiring drops bytes at 50 ns
 FACTORY = {"chip1": "../bridge/chip1/bad_blocks.json", "chip2": "../bridge/bad_blocks.json"}
 R_FACTORY, R_GROWN, R_RETIRED, R_RESERVED = 1, 2, 3, 4
 n = NandPerf()
@@ -116,13 +117,16 @@ def main():
     ap.add_argument("chip", choices=sorted(FACTORY))
     ap.add_argument("--retired", type=int, nargs="*", default=[])
     ap.add_argument("--grown", type=int, nargs="*", default=[])
+    ap.add_argument("--safe", action="store_true", help="100 ns bus timing instead of 50/30 ns")
     a = ap.parse_args()
+    if a.safe:
+        FAST.update(SAFE)
     factory = json.load(open(os.path.join(HERE, FACTORY[a.chip])))["bad_blocks"]
     entries = sorted({(0, R_RESERVED)} | {(b, R_FACTORY) for b in factory} | {(b, R_GROWN) for b in a.grown} |
                      {(b, R_RETIRED) for b in a.retired})
     bad = {b for b, _ in entries}
     good = [b for b in range(BLOCKS) if b not in bad]
-    out = dict(chip=a.chip, started=time.strftime("%Y-%m-%d %H:%M:%S"), bbt=entries, usable_blocks=len(good), phases=[])
+    out = dict(chip=a.chip, timing=dict(FAST), started=time.strftime("%Y-%m-%d %H:%M:%S"), bbt=entries, usable_blocks=len(good), phases=[])
     print("bad-block table: %s -> %d usable blocks" % (entries, len(good)))
 
     # 2. store + verify the table (block 0 pages 0 and 1)
