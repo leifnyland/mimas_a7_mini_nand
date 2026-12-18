@@ -1,0 +1,31 @@
+{
+ "revision_bits": "0x2",
+ "features": "0x10",
+ "opt_cmds": "0x34",
+ "manufacturer": "FORESEE",
+ "model": "FSNS8B004G",
+ "jedec_id": "0xcd",
+ "page_bytes": 4096,
+ "spare_bytes": 256,
+ "pages_per_block": 64,
+ "blocks_per_lun": 2048,
+ "luns": 1,
+ "addr_cycles": {
+  "row": 3,
+  "col": 2
+ },
+ "bits_per_cell": 1,
+ "max_bad_blocks_per_lun": 40,
+ "block_endurance_raw": "0x501",
+ "guaranteed_good_blocks_at_start": 1,
+ "guaranteed_block_endurance_raw": "0x301",
+ "programs_per_page": 1,
+ "ecc_bits": 8,
+ "io_pin_capacitance_pf": 8,
+ "async_timing_modes": "0b11111",
+ "tPROG_max_us": 700,
+ "tBERS_max_us": 10000,
+ "tR_max_us": 25,
+ "tCCS_min_ns": 60,
+ "total_bytes_main": 536870912
+}
