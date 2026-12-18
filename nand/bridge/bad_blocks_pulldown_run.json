@@ -1,0 +1,12 @@
+{
+ "device": "FSNS8B004G",
+ "scanned_blocks": 2048,
+ "checked_pages": [
+  0,
+  1,
+  63
+ ],
+ "bad_blocks": [],
+ "pass_mismatch_blocks": [],
+ "scanned_at": "2026-12-17 19:26:17"
+}
