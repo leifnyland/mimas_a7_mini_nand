@@ -1,0 +1,1367 @@
+{
+ "started": "2026-12-18 11:41:50",
+ "read_sweep": [
+  {
+   "RL": 1,
+   "RH": 1,
+   "SD": 1,
+   "tRC_ns": 20,
+   "err_bits": 1113632,
+   "pages_err": 64,
+   "MBps": 38.61
+  },
+  {
+   "RL": 1,
+   "RH": 2,
+   "SD": 1,
+   "tRC_ns": 30,
+   "err_bits": 1113632,
+   "pages_err": 64,
+   "MBps": 27.86
+  },
+  {
+   "RL": 1,
+   "RH": 2,
+   "SD": 2,
+   "tRC_ns": 30,
+   "err_bits": 576288,
+   "pages_err": 64,
+   "MBps": 27.86
+  },
+  {
+   "RL": 1,
+   "RH": 3,
+   "SD": 1,
+   "tRC_ns": 40,
+   "err_bits": 1113632,
+   "pages_err": 64,
+   "MBps": 21.79
+  },
+  {
+   "RL": 1,
+   "RH": 3,
+   "SD": 2,
+   "tRC_ns": 40,
+   "err_bits": 596959,
+   "pages_err": 64,
+   "MBps": 21.79
+  },
+  {
+   "RL": 1,
+   "RH": 3,
+   "SD": 3,
+   "tRC_ns": 40,
+   "err_bits": 0,
+   "pages_err": 0,
+   "MBps": 21.79
+  },
+  {
+   "RL": 1,
+   "RH": 4,
+   "SD": 1,
+   "tRC_ns": 50,
+   "err_bits": 1113632,
+   "pages_err": 64,
+   "MBps": 17.89
+  },
+  {
+   "RL": 1,
+   "RH": 4,
+   "SD": 2,
+   "tRC_ns": 50,
+   "err_bits": 554963,
+   "pages_err": 64,
+   "MBps": 17.89
+  },
+  {
+   "RL": 1,
+   "RH": 4,
+   "SD": 3,
+   "tRC_ns": 50,
+   "err_bits": 0,
+   "pages_err": 0,
+   "MBps": 17.89
+  },
+  {
+   "RL": 1,
+   "RH": 4,
+   "SD": 4,
+   "tRC_ns": 50,
+   "err_bits": 0,
+   "pages_err": 0,
+   "MBps": 17.89
+  },
+  {
+   "RL": 1,
+   "RH": 5,
+   "SD": 1,
+   "tRC_ns": 60,
+   "err_bits": 1113632,
+   "pages_err": 64,
+   "MBps": 15.18
+  },
+  {
+   "RL": 1,
+   "RH": 5,
+   "SD": 2,
+   "tRC_ns": 60,
+   "err_bits": 568891,
+   "pages_err": 64,
+   "MBps": 15.18
+  },
+  {
+   "RL": 1,
+   "RH": 5,
+   "SD": 3,
+   "tRC_ns": 60,
+   "err_bits": 0,
+   "pages_err": 0,
+   "MBps": 15.18
+  },
+  {
+   "RL": 1,
+   "RH": 5,
+   "SD": 4,
+   "tRC_ns": 60,
+   "err_bits": 0,
+   "pages_err": 0,
+   "MBps": 15.18
+  },
+  {
+   "RL": 1,
+   "RH": 5,
+   "SD": 5,
+   "tRC_ns": 60,
+   "err_bits": 0,
+   "pages_err": 0,
+   "MBps": 15.18
+  },
+  {
+   "RL": 2,
+   "RH": 1,
+   "SD": 1,
+   "tRC_ns": 30,
+   "err_bits": 1113632,
+   "pages_err": 64,
+   "MBps": 27.86
+  },
+  {
+   "RL": 2,
+   "RH": 1,
+   "SD": 2,
+   "tRC_ns": 30,
+   "err_bits": 252692,
+   "pages_err": 64,
+   "MBps": 27.86
+  },
+  {
+   "RL": 2,
+   "RH": 2,
+   "SD": 1,
+   "tRC_ns": 40,
+   "err_bits": 1113629,
+   "pages_err": 64,
+   "MBps": 21.79
+  },
+  {
+   "RL": 2,
+   "RH": 2,
+   "SD": 2,
+   "tRC_ns": 40,
+   "err_bits": 596960,
+   "pages_err": 64,
+   "MBps": 21.79
+  },
+  {
+   "RL": 2,
+   "RH": 2,
+   "SD": 3,
+   "tRC_ns": 40,
+   "err_bits": 0,
+   "pages_err": 0,
+   "MBps": 21.79
+  },
+  {
+   "RL": 2,
+   "RH": 3,
+   "SD": 1,
+   "tRC_ns": 50,
+   "err_bits": 1113632,
+   "pages_err": 64,
+   "MBps": 17.89
+  },
+  {
+   "RL": 2,
+   "RH": 3,
+   "SD": 2,
+   "tRC_ns": 50,
+   "err_bits": 589592,
+   "pages_err": 64,
+   "MBps": 17.89
+  },
+  {
+   "RL": 2,
+   "RH": 3,
+   "SD": 3,
+   "tRC_ns": 50,
+   "err_bits": 0,
+   "pages_err": 0,
+   "MBps": 17.89
+  },
+  {
+   "RL": 2,
+   "RH": 3,
+   "SD": 4,
+   "tRC_ns": 50,
+   "err_bits": 0,
+   "pages_err": 0,
+   "MBps": 17.89
+  },
+  {
+   "RL": 2,
+   "RH": 4,
+   "SD": 1,
+   "tRC_ns": 60,
+   "err_bits": 1113632,
+   "pages_err": 64,
+   "MBps": 15.18
+  },
+  {
+   "RL": 2,
+   "RH": 4,
+   "SD": 2,
+   "tRC_ns": 60,
+   "err_bits": 520146,
+   "pages_err": 64,
+   "MBps": 15.18
+  },
+  {
+   "RL": 2,
+   "RH": 4,
+   "SD": 3,
+   "tRC_ns": 60,
+   "err_bits": 0,
+   "pages_err": 0,
+   "MBps": 15.18
+  },
+  {
+   "RL": 2,
+   "RH": 4,
+   "SD": 4,
+   "tRC_ns": 60,
+   "err_bits": 0,
+   "pages_err": 0,
+   "MBps": 15.18
+  },
+  {
+   "RL": 2,
+   "RH": 4,
+   "SD": 5,
+   "tRC_ns": 60,
+   "err_bits": 0,
+   "pages_err": 0,
+   "MBps": 15.18
+  },
+  {
+   "RL": 2,
+   "RH": 5,
+   "SD": 1,
+   "tRC_ns": 70,
+   "err_bits": 1113632,
+   "pages_err": 64,
+   "MBps": 13.18
+  },
+  {
+   "RL": 2,
+   "RH": 5,
+   "SD": 2,
+   "tRC_ns": 70,
+   "err_bits": 534490,
+   "pages_err": 64,
+   "MBps": 13.18
+  },
+  {
+   "RL": 2,
+   "RH": 5,
+   "SD": 3,
+   "tRC_ns": 70,
+   "err_bits": 0,
+   "pages_err": 0,
+   "MBps": 13.18
+  },
+  {
+   "RL": 2,
+   "RH": 5,
+   "SD": 4,
+   "tRC_ns": 70,
+   "err_bits": 0,
+   "pages_err": 0,
+   "MBps": 13.18
+  },
+  {
+   "RL": 2,
+   "RH": 5,
+   "SD": 5,
+   "tRC_ns": 70,
+   "err_bits": 0,
+   "pages_err": 0,
+   "MBps": 13.18
+  },
+  {
+   "RL": 2,
+   "RH": 5,
+   "SD": 6,
+   "tRC_ns": 70,
+   "err_bits": 0,
+   "pages_err": 0,
+   "MBps": 13.18
+  },
+  {
+   "RL": 3,
+   "RH": 1,
+   "SD": 1,
+   "tRC_ns": 40,
+   "err_bits": 1110835,
+   "pages_err": 64,
+   "MBps": 21.79
+  },
+  {
+   "RL": 3,
+   "RH": 1,
+   "SD": 2,
+   "tRC_ns": 40,
+   "err_bits": 294687,
+   "pages_err": 64,
+   "MBps": 21.79
+  },
+  {
+   "RL": 3,
+   "RH": 1,
+   "SD": 3,
+   "tRC_ns": 40,
+   "err_bits": 13327,
+   "pages_err": 2,
+   "MBps": 21.79
+  },
+  {
+   "RL": 3,
+   "RH": 2,
+   "SD": 1,
+   "tRC_ns": 50,
+   "err_bits": 1113620,
+   "pages_err": 64,
+   "MBps": 17.89
+  },
+  {
+   "RL": 3,
+   "RH": 2,
+   "SD": 2,
+   "tRC_ns": 50,
+   "err_bits": 662587,
+   "pages_err": 64,
+   "MBps": 17.89
+  },
+  {
+   "RL": 3,
+   "RH": 2,
+   "SD": 3,
+   "tRC_ns": 50,
+   "err_bits": 0,
+   "pages_err": 0,
+   "MBps": 17.89
+  },
+  {
+   "RL": 3,
+   "RH": 2,
+   "SD": 4,
+   "tRC_ns": 50,
+   "err_bits": 15,
+   "pages_err": 4,
+   "MBps": 17.89
+  },
+  {
+   "RL": 3,
+   "RH": 3,
+   "SD": 1,
+   "tRC_ns": 60,
+   "err_bits": 1076893,
+   "pages_err": 64,
+   "MBps": 15.18
+  },
+  {
+   "RL": 3,
+   "RH": 3,
+   "SD": 2,
+   "tRC_ns": 60,
+   "err_bits": 601483,
+   "pages_err": 64,
+   "MBps": 15.18
+  },
+  {
+   "RL": 3,
+   "RH": 3,
+   "SD": 3,
+   "tRC_ns": 60,
+   "err_bits": 36722,
+   "pages_err": 4,
+   "MBps": 15.18
+  },
+  {
+   "RL": 3,
+   "RH": 3,
+   "SD": 4,
+   "tRC_ns": 60,
+   "err_bits": 36739,
+   "pages_err": 4,
+   "MBps": 15.18
+  },
+  {
+   "RL": 3,
+   "RH": 3,
+   "SD": 5,
+   "tRC_ns": 60,
+   "err_bits": 36739,
+   "pages_err": 4,
+   "MBps": 15.18
+  },
+  {
+   "RL": 3,
+   "RH": 4,
+   "SD": 1,
+   "tRC_ns": 70,
+   "err_bits": 1113632,
+   "pages_err": 64,
+   "MBps": 13.18
+  },
+  {
+   "RL": 3,
+   "RH": 4,
+   "SD": 2,
+   "tRC_ns": 70,
+   "err_bits": 596091,
+   "pages_err": 64,
+   "MBps": 13.18
+  },
+  {
+   "RL": 3,
+   "RH": 4,
+   "SD": 3,
+   "tRC_ns": 70,
+   "err_bits": 0,
+   "pages_err": 0,
+   "MBps": 13.18
+  },
+  {
+   "RL": 3,
+   "RH": 4,
+   "SD": 4,
+   "tRC_ns": 70,
+   "err_bits": 0,
+   "pages_err": 0,
+   "MBps": 13.18
+  },
+  {
+   "RL": 3,
+   "RH": 4,
+   "SD": 5,
+   "tRC_ns": 70,
+   "err_bits": 0,
+   "pages_err": 0,
+   "MBps": 13.18
+  },
+  {
+   "RL": 3,
+   "RH": 4,
+   "SD": 6,
+   "tRC_ns": 70,
+   "err_bits": 0,
+   "pages_err": 0,
+   "MBps": 13.18
+  },
+  {
+   "RL": 3,
+   "RH": 5,
+   "SD": 1,
+   "tRC_ns": 80,
+   "err_bits": 1113632,
+   "pages_err": 64,
+   "MBps": 11.64
+  },
+  {
+   "RL": 3,
+   "RH": 5,
+   "SD": 2,
+   "tRC_ns": 80,
+   "err_bits": 559762,
+   "pages_err": 64,
+   "MBps": 11.64
+  },
+  {
+   "RL": 3,
+   "RH": 5,
+   "SD": 3,
+   "tRC_ns": 80,
+   "err_bits": 0,
+   "pages_err": 0,
+   "MBps": 11.64
+  },
+  {
+   "RL": 3,
+   "RH": 5,
+   "SD": 4,
+   "tRC_ns": 80,
+   "err_bits": 0,
+   "pages_err": 0,
+   "MBps": 11.64
+  },
+  {
+   "RL": 3,
+   "RH": 5,
+   "SD": 5,
+   "tRC_ns": 80,
+   "err_bits": 0,
+   "pages_err": 0,
+   "MBps": 11.64
+  },
+  {
+   "RL": 3,
+   "RH": 5,
+   "SD": 6,
+   "tRC_ns": 80,
+   "err_bits": 0,
+   "pages_err": 0,
+   "MBps": 11.64
+  },
+  {
+   "RL": 3,
+   "RH": 5,
+   "SD": 7,
+   "tRC_ns": 80,
+   "err_bits": 0,
+   "pages_err": 0,
+   "MBps": 11.64
+  },
+  {
+   "RL": 4,
+   "RH": 1,
+   "SD": 1,
+   "tRC_ns": 50,
+   "err_bits": 1113632,
+   "pages_err": 64,
+   "MBps": 17.89
+  },
+  {
+   "RL": 4,
+   "RH": 1,
+   "SD": 2,
+   "tRC_ns": 50,
+   "err_bits": 270462,
+   "pages_err": 64,
+   "MBps": 17.89
+  },
+  {
+   "RL": 4,
+   "RH": 1,
+   "SD": 3,
+   "tRC_ns": 50,
+   "err_bits": 0,
+   "pages_err": 0,
+   "MBps": 17.89
+  },
+  {
+   "RL": 4,
+   "RH": 1,
+   "SD": 4,
+   "tRC_ns": 50,
+   "err_bits": 0,
+   "pages_err": 0,
+   "MBps": 17.89
+  },
+  {
+   "RL": 4,
+   "RH": 2,
+   "SD": 1,
+   "tRC_ns": 60,
+   "err_bits": 1076893,
+   "pages_err": 64,
+   "MBps": 15.18
+  },
+  {
+   "RL": 4,
+   "RH": 2,
+   "SD": 2,
+   "tRC_ns": 60,
+   "err_bits": 655934,
+   "pages_err": 64,
+   "MBps": 15.18
+  },
+  {
+   "RL": 4,
+   "RH": 2,
+   "SD": 3,
+   "tRC_ns": 60,
+   "err_bits": 36724,
+   "pages_err": 4,
+   "MBps": 15.18
+  },
+  {
+   "RL": 4,
+   "RH": 2,
+   "SD": 4,
+   "tRC_ns": 60,
+   "err_bits": 36739,
+   "pages_err": 4,
+   "MBps": 15.18
+  },
+  {
+   "RL": 4,
+   "RH": 2,
+   "SD": 5,
+   "tRC_ns": 60,
+   "err_bits": 36739,
+   "pages_err": 4,
+   "MBps": 15.18
+  },
+  {
+   "RL": 4,
+   "RH": 3,
+   "SD": 1,
+   "tRC_ns": 70,
+   "err_bits": 1113632,
+   "pages_err": 64,
+   "MBps": 13.18
+  },
+  {
+   "RL": 4,
+   "RH": 3,
+   "SD": 2,
+   "tRC_ns": 70,
+   "err_bits": 572725,
+   "pages_err": 64,
+   "MBps": 13.18
+  },
+  {
+   "RL": 4,
+   "RH": 3,
+   "SD": 3,
+   "tRC_ns": 70,
+   "err_bits": 0,
+   "pages_err": 0,
+   "MBps": 13.18
+  },
+  {
+   "RL": 4,
+   "RH": 3,
+   "SD": 4,
+   "tRC_ns": 70,
+   "err_bits": 0,
+   "pages_err": 0,
+   "MBps": 13.18
+  },
+  {
+   "RL": 4,
+   "RH": 3,
+   "SD": 5,
+   "tRC_ns": 70,
+   "err_bits": 0,
+   "pages_err": 0,
+   "MBps": 13.18
+  },
+  {
+   "RL": 4,
+   "RH": 3,
+   "SD": 6,
+   "tRC_ns": 70,
+   "err_bits": 0,
+   "pages_err": 0,
+   "MBps": 13.18
+  },
+  {
+   "RL": 4,
+   "RH": 4,
+   "SD": 1,
+   "tRC_ns": 80,
+   "err_bits": 1113617,
+   "pages_err": 64,
+   "MBps": 11.64
+  },
+  {
+   "RL": 4,
+   "RH": 4,
+   "SD": 2,
+   "tRC_ns": 80,
+   "err_bits": 575627,
+   "pages_err": 64,
+   "MBps": 11.64
+  },
+  {
+   "RL": 4,
+   "RH": 4,
+   "SD": 3,
+   "tRC_ns": 80,
+   "err_bits": 0,
+   "pages_err": 0,
+   "MBps": 11.64
+  },
+  {
+   "RL": 4,
+   "RH": 4,
+   "SD": 4,
+   "tRC_ns": 80,
+   "err_bits": 15,
+   "pages_err": 4,
+   "MBps": 11.64
+  },
+  {
+   "RL": 4,
+   "RH": 4,
+   "SD": 5,
+   "tRC_ns": 80,
+   "err_bits": 15,
+   "pages_err": 4,
+   "MBps": 11.64
+  },
+  {
+   "RL": 4,
+   "RH": 4,
+   "SD": 6,
+   "tRC_ns": 80,
+   "err_bits": 15,
+   "pages_err": 4,
+   "MBps": 11.64
+  },
+  {
+   "RL": 4,
+   "RH": 4,
+   "SD": 7,
+   "tRC_ns": 80,
+   "err_bits": 15,
+   "pages_err": 4,
+   "MBps": 11.64
+  },
+  {
+   "RL": 4,
+   "RH": 5,
+   "SD": 1,
+   "tRC_ns": 90,
+   "err_bits": 1113632,
+   "pages_err": 64,
+   "MBps": 10.43
+  },
+  {
+   "RL": 4,
+   "RH": 5,
+   "SD": 2,
+   "tRC_ns": 90,
+   "err_bits": 551212,
+   "pages_err": 64,
+   "MBps": 10.43
+  },
+  {
+   "RL": 4,
+   "RH": 5,
+   "SD": 3,
+   "tRC_ns": 90,
+   "err_bits": 0,
+   "pages_err": 0,
+   "MBps": 10.43
+  },
+  {
+   "RL": 4,
+   "RH": 5,
+   "SD": 4,
+   "tRC_ns": 90,
+   "err_bits": 0,
+   "pages_err": 0,
+   "MBps": 10.43
+  },
+  {
+   "RL": 4,
+   "RH": 5,
+   "SD": 5,
+   "tRC_ns": 90,
+   "err_bits": 0,
+   "pages_err": 0,
+   "MBps": 10.43
+  },
+  {
+   "RL": 4,
+   "RH": 5,
+   "SD": 6,
+   "tRC_ns": 90,
+   "err_bits": 0,
+   "pages_err": 0,
+   "MBps": 10.43
+  },
+  {
+   "RL": 4,
+   "RH": 5,
+   "SD": 7,
+   "tRC_ns": 90,
+   "err_bits": 0,
+   "pages_err": 0,
+   "MBps": 10.43
+  },
+  {
+   "RL": 4,
+   "RH": 5,
+   "SD": 8,
+   "tRC_ns": 90,
+   "err_bits": 0,
+   "pages_err": 0,
+   "MBps": 10.43
+  },
+  {
+   "RL": 5,
+   "RH": 1,
+   "SD": 1,
+   "tRC_ns": 60,
+   "err_bits": 1113632,
+   "pages_err": 64,
+   "MBps": 15.18
+  },
+  {
+   "RL": 5,
+   "RH": 1,
+   "SD": 2,
+   "tRC_ns": 60,
+   "err_bits": 247820,
+   "pages_err": 64,
+   "MBps": 15.18
+  },
+  {
+   "RL": 5,
+   "RH": 1,
+   "SD": 3,
+   "tRC_ns": 60,
+   "err_bits": 0,
+   "pages_err": 0,
+   "MBps": 15.18
+  },
+  {
+   "RL": 5,
+   "RH": 1,
+   "SD": 4,
+   "tRC_ns": 60,
+   "err_bits": 0,
+   "pages_err": 0,
+   "MBps": 15.18
+  },
+  {
+   "RL": 5,
+   "RH": 1,
+   "SD": 5,
+   "tRC_ns": 60,
+   "err_bits": 0,
+   "pages_err": 0,
+   "MBps": 15.18
+  },
+  {
+   "RL": 5,
+   "RH": 2,
+   "SD": 1,
+   "tRC_ns": 70,
+   "err_bits": 1076893,
+   "pages_err": 64,
+   "MBps": 13.18
+  },
+  {
+   "RL": 5,
+   "RH": 2,
+   "SD": 2,
+   "tRC_ns": 70,
+   "err_bits": 642105,
+   "pages_err": 64,
+   "MBps": 13.18
+  },
+  {
+   "RL": 5,
+   "RH": 2,
+   "SD": 3,
+   "tRC_ns": 70,
+   "err_bits": 36724,
+   "pages_err": 4,
+   "MBps": 13.18
+  },
+  {
+   "RL": 5,
+   "RH": 2,
+   "SD": 4,
+   "tRC_ns": 70,
+   "err_bits": 36739,
+   "pages_err": 4,
+   "MBps": 13.18
+  },
+  {
+   "RL": 5,
+   "RH": 2,
+   "SD": 5,
+   "tRC_ns": 70,
+   "err_bits": 36739,
+   "pages_err": 4,
+   "MBps": 13.18
+  },
+  {
+   "RL": 5,
+   "RH": 2,
+   "SD": 6,
+   "tRC_ns": 70,
+   "err_bits": 36739,
+   "pages_err": 4,
+   "MBps": 13.18
+  },
+  {
+   "RL": 5,
+   "RH": 3,
+   "SD": 1,
+   "tRC_ns": 80,
+   "err_bits": 1113632,
+   "pages_err": 64,
+   "MBps": 11.64
+  },
+  {
+   "RL": 5,
+   "RH": 3,
+   "SD": 2,
+   "tRC_ns": 80,
+   "err_bits": 585994,
+   "pages_err": 64,
+   "MBps": 11.64
+  },
+  {
+   "RL": 5,
+   "RH": 3,
+   "SD": 3,
+   "tRC_ns": 80,
+   "err_bits": 0,
+   "pages_err": 0,
+   "MBps": 11.64
+  },
+  {
+   "RL": 5,
+   "RH": 3,
+   "SD": 4,
+   "tRC_ns": 80,
+   "err_bits": 0,
+   "pages_err": 0,
+   "MBps": 11.64
+  },
+  {
+   "RL": 5,
+   "RH": 3,
+   "SD": 5,
+   "tRC_ns": 80,
+   "err_bits": 0,
+   "pages_err": 0,
+   "MBps": 11.64
+  },
+  {
+   "RL": 5,
+   "RH": 3,
+   "SD": 6,
+   "tRC_ns": 80,
+   "err_bits": 0,
+   "pages_err": 0,
+   "MBps": 11.64
+  },
+  {
+   "RL": 5,
+   "RH": 3,
+   "SD": 7,
+   "tRC_ns": 80,
+   "err_bits": 0,
+   "pages_err": 0,
+   "MBps": 11.64
+  },
+  {
+   "RL": 5,
+   "RH": 4,
+   "SD": 1,
+   "tRC_ns": 90,
+   "err_bits": 1113632,
+   "pages_err": 64,
+   "MBps": 10.43
+  },
+  {
+   "RL": 5,
+   "RH": 4,
+   "SD": 2,
+   "tRC_ns": 90,
+   "err_bits": 553124,
+   "pages_err": 64,
+   "MBps": 10.43
+  },
+  {
+   "RL": 5,
+   "RH": 4,
+   "SD": 3,
+   "tRC_ns": 90,
+   "err_bits": 0,
+   "pages_err": 0,
+   "MBps": 10.43
+  },
+  {
+   "RL": 5,
+   "RH": 4,
+   "SD": 4,
+   "tRC_ns": 90,
+   "err_bits": 0,
+   "pages_err": 0,
+   "MBps": 10.43
+  },
+  {
+   "RL": 5,
+   "RH": 4,
+   "SD": 5,
+   "tRC_ns": 90,
+   "err_bits": 0,
+   "pages_err": 0,
+   "MBps": 10.43
+  },
+  {
+   "RL": 5,
+   "RH": 4,
+   "SD": 6,
+   "tRC_ns": 90,
+   "err_bits": 0,
+   "pages_err": 0,
+   "MBps": 10.43
+  },
+  {
+   "RL": 5,
+   "RH": 4,
+   "SD": 7,
+   "tRC_ns": 90,
+   "err_bits": 0,
+   "pages_err": 0,
+   "MBps": 10.43
+  },
+  {
+   "RL": 5,
+   "RH": 4,
+   "SD": 8,
+   "tRC_ns": 90,
+   "err_bits": 0,
+   "pages_err": 0,
+   "MBps": 10.43
+  },
+  {
+   "RL": 5,
+   "RH": 5,
+   "SD": 1,
+   "tRC_ns": 100,
+   "err_bits": 1113632,
+   "pages_err": 64,
+   "MBps": 9.44
+  },
+  {
+   "RL": 5,
+   "RH": 5,
+   "SD": 2,
+   "tRC_ns": 100,
+   "err_bits": 554712,
+   "pages_err": 64,
+   "MBps": 9.44
+  },
+  {
+   "RL": 5,
+   "RH": 5,
+   "SD": 3,
+   "tRC_ns": 100,
+   "err_bits": 0,
+   "pages_err": 0,
+   "MBps": 9.44
+  },
+  {
+   "RL": 5,
+   "RH": 5,
+   "SD": 4,
+   "tRC_ns": 100,
+   "err_bits": 0,
+   "pages_err": 0,
+   "MBps": 9.44
+  },
+  {
+   "RL": 5,
+   "RH": 5,
+   "SD": 5,
+   "tRC_ns": 100,
+   "err_bits": 0,
+   "pages_err": 0,
+   "MBps": 9.44
+  },
+  {
+   "RL": 5,
+   "RH": 5,
+   "SD": 6,
+   "tRC_ns": 100,
+   "err_bits": 0,
+   "pages_err": 0,
+   "MBps": 9.44
+  },
+  {
+   "RL": 5,
+   "RH": 5,
+   "SD": 7,
+   "tRC_ns": 100,
+   "err_bits": 0,
+   "pages_err": 0,
+   "MBps": 9.44
+  },
+  {
+   "RL": 5,
+   "RH": 5,
+   "SD": 8,
+   "tRC_ns": 100,
+   "err_bits": 0,
+   "pages_err": 0,
+   "MBps": 9.44
+  },
+  {
+   "RL": 5,
+   "RH": 5,
+   "SD": 9,
+   "tRC_ns": 100,
+   "err_bits": 0,
+   "pages_err": 0,
+   "MBps": 9.44
+  }
+ ],
+ "cmd_addr_sweep": [
+  {
+   "T": 4,
+   "err_bits": 0,
+   "tR_avg_us": 23.9184375
+  },
+  {
+   "T": 5,
+   "err_bits": 0,
+   "tR_avg_us": 23.91796875
+  },
+  {
+   "T": 8,
+   "err_bits": 0,
+   "tR_avg_us": 23.9175
+  }
+ ],
+ "write_sweep": [
+  {
+   "block": 2001,
+   "WL": 1,
+   "WH": 1,
+   "tWC_ns": 20,
+   "st_fail": 0,
+   "err_bits": 0,
+   "pages_err": 0,
+   "MBps": 7.171,
+   "tPROG_avg_us": 515.67953125
+  },
+  {
+   "block": 2002,
+   "WL": 1,
+   "WH": 2,
+   "tWC_ns": 30,
+   "st_fail": 0,
+   "err_bits": 0,
+   "pages_err": 0,
+   "MBps": 6.62,
+   "tPROG_avg_us": 522.700625
+  },
+  {
+   "block": 2003,
+   "WL": 1,
+   "WH": 3,
+   "tWC_ns": 40,
+   "st_fail": 0,
+   "err_bits": 0,
+   "pages_err": 0,
+   "MBps": 6.273,
+   "tPROG_avg_us": 515.58421875
+  },
+  {
+   "block": 2004,
+   "WL": 1,
+   "WH": 4,
+   "tWC_ns": 50,
+   "st_fail": 0,
+   "err_bits": 0,
+   "pages_err": 0,
+   "MBps": 5.839,
+   "tPROG_avg_us": 523.5609375
+  },
+  {
+   "block": 2005,
+   "WL": 2,
+   "WH": 1,
+   "tWC_ns": 30,
+   "st_fail": 0,
+   "err_bits": 0,
+   "pages_err": 0,
+   "MBps": 6.674,
+   "tPROG_avg_us": 517.375625
+  },
+  {
+   "block": 2006,
+   "WL": 2,
+   "WH": 2,
+   "tWC_ns": 40,
+   "st_fail": 0,
+   "err_bits": 0,
+   "pages_err": 0,
+   "MBps": 6.217,
+   "tPROG_avg_us": 521.79171875
+  },
+  {
+   "block": 2007,
+   "WL": 2,
+   "WH": 3,
+   "tWC_ns": 50,
+   "st_fail": 0,
+   "err_bits": 0,
+   "pages_err": 0,
+   "MBps": 5.874,
+   "tPROG_avg_us": 519.136875
+  },
+  {
+   "block": 2008,
+   "WL": 2,
+   "WH": 4,
+   "tWC_ns": 60,
+   "st_fail": 0,
+   "err_bits": 0,
+   "pages_err": 0,
+   "MBps": 5.504,
+   "tPROG_avg_us": 525.400625
+  },
+  {
+   "block": 2009,
+   "WL": 3,
+   "WH": 1,
+   "tWC_ns": 40,
+   "st_fail": 0,
+   "err_bits": 0,
+   "pages_err": 0,
+   "MBps": 6.232,
+   "tPROG_avg_us": 520.06609375
+  },
+  {
+   "block": 2010,
+   "WL": 3,
+   "WH": 2,
+   "tWC_ns": 50,
+   "st_fail": 0,
+   "err_bits": 0,
+   "pages_err": 0,
+   "MBps": 5.832,
+   "tPROG_avg_us": 524.4959375
+  },
+  {
+   "block": 2011,
+   "WL": 3,
+   "WH": 3,
+   "tWC_ns": 60,
+   "st_fail": 0,
+   "err_bits": 0,
+   "pages_err": 0,
+   "MBps": 5.555,
+   "tPROG_avg_us": 518.23125
+  },
+  {
+   "block": 2012,
+   "WL": 3,
+   "WH": 4,
+   "tWC_ns": 70,
+   "st_fail": 0,
+   "err_bits": 0,
+   "pages_err": 0,
+   "MBps": 5.217,
+   "tPROG_avg_us": 525.4059375
+  },
+  {
+   "block": 2013,
+   "WL": 4,
+   "WH": 1,
+   "tWC_ns": 50,
+   "st_fail": 0,
+   "err_bits": 0,
+   "pages_err": 0,
+   "MBps": 5.895,
+   "tPROG_avg_us": 516.4865625
+  },
+  {
+   "block": 2014,
+   "WL": 4,
+   "WH": 2,
+   "tWC_ns": 60,
+   "st_fail": 0,
+   "err_bits": 0,
+   "pages_err": 0,
+   "MBps": 5.536,
+   "tPROG_avg_us": 520.9246875
+  },
+  {
+   "block": 2015,
+   "WL": 4,
+   "WH": 3,
+   "tWC_ns": 70,
+   "st_fail": 0,
+   "err_bits": 0,
+   "pages_err": 0,
+   "MBps": 5.273,
+   "tPROG_avg_us": 516.48484375
+  },
+  {
+   "block": 2016,
+   "WL": 4,
+   "WH": 4,
+   "tWC_ns": 80,
+   "st_fail": 0,
+   "err_bits": 0,
+   "pages_err": 0,
+   "MBps": 4.959,
+   "tPROG_avg_us": 525.34078125
+  }
+ ],
+ "blocks_used": [
+  2000,
+  2016
+ ],
+ "jtag_link": [
+  {
+   "khz": 1000,
+   "ok": true,
+   "seconds": 0.05,
+   "MBps_excl_setup": 0.116
+  },
+  {
+   "khz": 3000,
+   "ok": true,
+   "seconds": 0.024,
+   "MBps_excl_setup": 0.337
+  },
+  {
+   "khz": 6000,
+   "ok": true,
+   "seconds": 0.017,
+   "MBps_excl_setup": 0.6227
+  },
+  {
+   "khz": 10000,
+   "ok": true,
+   "seconds": 0.014,
+   "MBps_excl_setup": 0.9533
+  },
+  {
+   "khz": 15000,
+   "ok": true,
+   "seconds": 0.012,
+   "MBps_excl_setup": 1.3707
+  },
+  {
+   "khz": 30000,
+   "ok": true,
+   "seconds": 0.011,
+   "MBps_excl_setup": 1.7361
+  }
+ ]
+}

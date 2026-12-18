@@ -1,0 +1,80 @@
+[
+ {
+  "page": 0,
+  "pattern": "00",
+  "ecc": false,
+  "user_ones_frac": 0.0,
+  "stored_ones_frac": 0.4991,
+  "bits_differing_from_model": 0,
+  "marker": "ffff",
+  "st_fail": 0,
+  "readback_raw_errors": 0,
+  "readback_residual": 0,
+  "ecc_corrected": 0
+ },
+ {
+  "page": 1,
+  "pattern": "ff",
+  "ecc": false,
+  "user_ones_frac": 1.0,
+  "stored_ones_frac": 0.4946,
+  "bits_differing_from_model": 0,
+  "marker": "ffff",
+  "st_fail": 0,
+  "readback_raw_errors": 0,
+  "readback_residual": 0,
+  "ecc_corrected": 0
+ },
+ {
+  "page": 2,
+  "pattern": "55aa",
+  "ecc": false,
+  "user_ones_frac": 0.5,
+  "stored_ones_frac": 0.4959,
+  "bits_differing_from_model": 0,
+  "marker": "ffff",
+  "st_fail": 0,
+  "readback_raw_errors": 0,
+  "readback_residual": 0,
+  "ecc_corrected": 0
+ },
+ {
+  "page": 3,
+  "pattern": "lfsr",
+  "ecc": false,
+  "user_ones_frac": 0.499,
+  "stored_ones_frac": 0.5003,
+  "bits_differing_from_model": 0,
+  "marker": "ffff",
+  "st_fail": 0,
+  "readback_raw_errors": 0,
+  "readback_residual": 0,
+  "ecc_corrected": 0
+ },
+ {
+  "page": 4,
+  "pattern": "00",
+  "ecc": true,
+  "user_ones_frac": 0.0,
+  "stored_ones_frac": 0.4943,
+  "bits_differing_from_model": 0,
+  "marker": "ffff",
+  "st_fail": 0,
+  "readback_raw_errors": 0,
+  "readback_residual": 0,
+  "ecc_corrected": 0
+ },
+ {
+  "page": 5,
+  "pattern": "ff",
+  "ecc": true,
+  "user_ones_frac": 1.0,
+  "stored_ones_frac": 0.5004,
+  "bits_differing_from_model": 0,
+  "marker": "ffff",
+  "st_fail": 0,
+  "readback_raw_errors": 0,
+  "readback_residual": 0,
+  "ecc_corrected": 0
+ }
+]

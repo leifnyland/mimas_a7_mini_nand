@@ -1,0 +1,696 @@
+{
+ "chip": "chip1",
+ "uid": "414141414857303030000d030024001a",
+ "started": "2026-12-18 11:43:01",
+ "phases": [
+  {
+   "name": "erase all",
+   "timing": {
+    "T": 4,
+    "RL": 2,
+    "RH": 3,
+    "WL": 2,
+    "WH": 1,
+    "SD": 3
+   },
+   "pattern": "lfsr",
+   "units": 2048,
+   "wall_s": 9.44,
+   "active_s": 9.356,
+   "MBps": null,
+   "pct": {
+    "chip_busy": 99.4,
+    "data_bus": 0.0,
+    "cmd_addr": 0.0,
+    "host_wait": 0.5,
+    "other": 0.0
+   },
+   "err_bits": 0,
+   "err_bytes": 0,
+   "pages_with_errors": 0,
+   "max_bit_errors_in_a_page": 0,
+   "status_fail": 0,
+   "status_not_ready": 0,
+   "bytes_checked": 0,
+   "bytes_written": 0,
+   "tR": {
+    "n": 0,
+    "avg_us": null,
+    "max_us": null,
+    "min_us": null
+   },
+   "tPROG": {
+    "n": 0,
+    "avg_us": null,
+    "max_us": null,
+    "min_us": null
+   },
+   "tBERS": {
+    "n": 2048,
+    "avg_us": 4566.036728515625,
+    "max_us": 4567.75,
+    "min_us": 4564.13
+   },
+   "log": []
+  },
+  {
+   "name": "blank-check all (fast)",
+   "timing": {
+    "T": 4,
+    "RL": 2,
+    "RH": 3,
+    "WL": 2,
+    "WH": 1,
+    "SD": 3
+   },
+   "pattern": "ff",
+   "units": 131072,
+   "wall_s": 32.18,
+   "active_s": 31.846,
+   "MBps": 17.912,
+   "pct": {
+    "chip_busy": 9.7,
+    "data_bus": 88.7,
+    "cmd_addr": 0.5,
+    "host_wait": 0.9,
+    "other": 0.2
+   },
+   "err_bits": 0,
+   "err_bytes": 0,
+   "pages_with_errors": 0,
+   "max_bit_errors_in_a_page": 0,
+   "status_fail": 0,
+   "status_not_ready": 0,
+   "bytes_checked": 570425344,
+   "bytes_written": 0,
+   "tR": {
+    "n": 131072,
+    "avg_us": 23.922040481567382,
+    "max_us": 23.94,
+    "min_us": 23.91
+   },
+   "tPROG": {
+    "n": 0,
+    "avg_us": null,
+    "max_us": null,
+    "min_us": null
+   },
+   "tBERS": {
+    "n": 0,
+    "avg_us": null,
+    "max_us": null,
+    "min_us": null
+   },
+   "log": []
+  },
+  {
+   "name": "program all (fast)",
+   "timing": {
+    "T": 4,
+    "RL": 2,
+    "RH": 3,
+    "WL": 2,
+    "WH": 1,
+    "SD": 3
+   },
+   "pattern": "lfsr",
+   "units": 131072,
+   "wall_s": 85.83,
+   "active_s": 85.487,
+   "MBps": 6.673,
+   "pct": {
+    "chip_busy": 79.1,
+    "data_bus": 20.0,
+    "cmd_addr": 0.2,
+    "host_wait": 0.4,
+    "other": 0.4
+   },
+   "err_bits": 0,
+   "err_bytes": 0,
+   "pages_with_errors": 0,
+   "max_bit_errors_in_a_page": 0,
+   "status_fail": 0,
+   "status_not_ready": 0,
+   "bytes_checked": 0,
+   "bytes_written": 570425344,
+   "tR": {
+    "n": 0,
+    "avg_us": null,
+    "max_us": null,
+    "min_us": null
+   },
+   "tPROG": {
+    "n": 131072,
+    "avg_us": 517.8506442260742,
+    "max_us": 591.3,
+    "min_us": 475.93
+   },
+   "tBERS": {
+    "n": 0,
+    "avg_us": null,
+    "max_us": null,
+    "min_us": null
+   },
+   "log": []
+  },
+  {
+   "name": "read-check all (fast)",
+   "timing": {
+    "T": 4,
+    "RL": 2,
+    "RH": 3,
+    "WL": 2,
+    "WH": 1,
+    "SD": 3
+   },
+   "pattern": "lfsr",
+   "units": 131072,
+   "wall_s": 32.25,
+   "active_s": 31.846,
+   "MBps": 17.912,
+   "pct": {
+    "chip_busy": 9.7,
+    "data_bus": 88.6,
+    "cmd_addr": 0.5,
+    "host_wait": 1.1,
+    "other": 0.2
+   },
+   "err_bits": 63,
+   "err_bytes": 63,
+   "pages_with_errors": 24,
+   "max_bit_errors_in_a_page": 40,
+   "status_fail": 0,
+   "status_not_ready": 0,
+   "bytes_checked": 570425344,
+   "bytes_written": 0,
+   "tR": {
+    "n": 131072,
+    "avg_us": 23.926954803466796,
+    "max_us": 23.94,
+    "min_us": 23.91
+   },
+   "tPROG": {
+    "n": 0,
+    "avg_us": null,
+    "max_us": null,
+    "min_us": null
+   },
+   "tBERS": {
+    "n": 0,
+    "avg_us": null,
+    "max_us": null,
+    "min_us": null
+   },
+   "log": [
+    {
+     "row": 14961,
+     "block": 233,
+     "page": 49,
+     "kind": "bit_errors",
+     "value": 1
+    },
+    {
+     "row": 40387,
+     "block": 631,
+     "page": 3,
+     "kind": "bit_errors",
+     "value": 1
+    },
+    {
+     "row": 40389,
+     "block": 631,
+     "page": 5,
+     "kind": "bit_errors",
+     "value": 1
+    },
+    {
+     "row": 40395,
+     "block": 631,
+     "page": 11,
+     "kind": "bit_errors",
+     "value": 1
+    },
+    {
+     "row": 40397,
+     "block": 631,
+     "page": 13,
+     "kind": "bit_errors",
+     "value": 1
+    },
+    {
+     "row": 40403,
+     "block": 631,
+     "page": 19,
+     "kind": "bit_errors",
+     "value": 1
+    },
+    {
+     "row": 40405,
+     "block": 631,
+     "page": 21,
+     "kind": "bit_errors",
+     "value": 1
+    },
+    {
+     "row": 40411,
+     "block": 631,
+     "page": 27,
+     "kind": "bit_errors",
+     "value": 1
+    },
+    {
+     "row": 40413,
+     "block": 631,
+     "page": 29,
+     "kind": "bit_errors",
+     "value": 1
+    },
+    {
+     "row": 40419,
+     "block": 631,
+     "page": 35,
+     "kind": "bit_errors",
+     "value": 1
+    },
+    {
+     "row": 40421,
+     "block": 631,
+     "page": 37,
+     "kind": "bit_errors",
+     "value": 1
+    },
+    {
+     "row": 40427,
+     "block": 631,
+     "page": 43,
+     "kind": "bit_errors",
+     "value": 1
+    },
+    {
+     "row": 40429,
+     "block": 631,
+     "page": 45,
+     "kind": "bit_errors",
+     "value": 1
+    },
+    {
+     "row": 40435,
+     "block": 631,
+     "page": 51,
+     "kind": "bit_errors",
+     "value": 1
+    },
+    {
+     "row": 40437,
+     "block": 631,
+     "page": 53,
+     "kind": "bit_errors",
+     "value": 1
+    },
+    {
+     "row": 40443,
+     "block": 631,
+     "page": 59,
+     "kind": "bit_errors",
+     "value": 1
+    },
+    {
+     "row": 40445,
+     "block": 631,
+     "page": 61,
+     "kind": "bit_errors",
+     "value": 1
+    },
+    {
+     "row": 40554,
+     "block": 633,
+     "page": 42,
+     "kind": "bit_errors",
+     "value": 40
+    },
+    {
+     "row": 96239,
+     "block": 1503,
+     "page": 47,
+     "kind": "bit_errors",
+     "value": 1
+    },
+    {
+     "row": 103391,
+     "block": 1615,
+     "page": 31,
+     "kind": "bit_errors",
+     "value": 1
+    },
+    {
+     "row": 107371,
+     "block": 1677,
+     "page": 43,
+     "kind": "bit_errors",
+     "value": 1
+    },
+    {
+     "row": 107373,
+     "block": 1677,
+     "page": 45,
+     "kind": "bit_errors",
+     "value": 1
+    },
+    {
+     "row": 125779,
+     "block": 1965,
+     "page": 19,
+     "kind": "bit_errors",
+     "value": 1
+    },
+    {
+     "row": 125781,
+     "block": 1965,
+     "page": 21,
+     "kind": "bit_errors",
+     "value": 1
+    }
+   ]
+  },
+  {
+   "name": "read-check all (safe)",
+   "timing": {
+    "T": 5,
+    "RL": 5,
+    "RH": 5,
+    "WL": 5,
+    "WH": 5,
+    "SD": 5
+   },
+   "pattern": "lfsr",
+   "units": 131072,
+   "wall_s": 60.79,
+   "active_s": 60.401,
+   "MBps": 9.444,
+   "pct": {
+    "chip_busy": 5.1,
+    "data_bus": 93.9,
+    "cmd_addr": 0.3,
+    "host_wait": 0.6,
+    "other": 0.1
+   },
+   "err_bits": 63,
+   "err_bytes": 63,
+   "pages_with_errors": 24,
+   "max_bit_errors_in_a_page": 40,
+   "status_fail": 0,
+   "status_not_ready": 0,
+   "bytes_checked": 570425344,
+   "bytes_written": 0,
+   "tR": {
+    "n": 131072,
+    "avg_us": 23.924630584716798,
+    "max_us": 23.94,
+    "min_us": 23.91
+   },
+   "tPROG": {
+    "n": 0,
+    "avg_us": null,
+    "max_us": null,
+    "min_us": null
+   },
+   "tBERS": {
+    "n": 0,
+    "avg_us": null,
+    "max_us": null,
+    "min_us": null
+   },
+   "log": [
+    {
+     "row": 14961,
+     "block": 233,
+     "page": 49,
+     "kind": "bit_errors",
+     "value": 1
+    },
+    {
+     "row": 40387,
+     "block": 631,
+     "page": 3,
+     "kind": "bit_errors",
+     "value": 1
+    },
+    {
+     "row": 40389,
+     "block": 631,
+     "page": 5,
+     "kind": "bit_errors",
+     "value": 1
+    },
+    {
+     "row": 40395,
+     "block": 631,
+     "page": 11,
+     "kind": "bit_errors",
+     "value": 1
+    },
+    {
+     "row": 40397,
+     "block": 631,
+     "page": 13,
+     "kind": "bit_errors",
+     "value": 1
+    },
+    {
+     "row": 40403,
+     "block": 631,
+     "page": 19,
+     "kind": "bit_errors",
+     "value": 1
+    },
+    {
+     "row": 40405,
+     "block": 631,
+     "page": 21,
+     "kind": "bit_errors",
+     "value": 1
+    },
+    {
+     "row": 40411,
+     "block": 631,
+     "page": 27,
+     "kind": "bit_errors",
+     "value": 1
+    },
+    {
+     "row": 40413,
+     "block": 631,
+     "page": 29,
+     "kind": "bit_errors",
+     "value": 1
+    },
+    {
+     "row": 40419,
+     "block": 631,
+     "page": 35,
+     "kind": "bit_errors",
+     "value": 1
+    },
+    {
+     "row": 40421,
+     "block": 631,
+     "page": 37,
+     "kind": "bit_errors",
+     "value": 1
+    },
+    {
+     "row": 40427,
+     "block": 631,
+     "page": 43,
+     "kind": "bit_errors",
+     "value": 1
+    },
+    {
+     "row": 40429,
+     "block": 631,
+     "page": 45,
+     "kind": "bit_errors",
+     "value": 1
+    },
+    {
+     "row": 40435,
+     "block": 631,
+     "page": 51,
+     "kind": "bit_errors",
+     "value": 1
+    },
+    {
+     "row": 40437,
+     "block": 631,
+     "page": 53,
+     "kind": "bit_errors",
+     "value": 1
+    },
+    {
+     "row": 40443,
+     "block": 631,
+     "page": 59,
+     "kind": "bit_errors",
+     "value": 1
+    },
+    {
+     "row": 40445,
+     "block": 631,
+     "page": 61,
+     "kind": "bit_errors",
+     "value": 1
+    },
+    {
+     "row": 40554,
+     "block": 633,
+     "page": 42,
+     "kind": "bit_errors",
+     "value": 40
+    },
+    {
+     "row": 96239,
+     "block": 1503,
+     "page": 47,
+     "kind": "bit_errors",
+     "value": 1
+    },
+    {
+     "row": 103391,
+     "block": 1615,
+     "page": 31,
+     "kind": "bit_errors",
+     "value": 1
+    },
+    {
+     "row": 107371,
+     "block": 1677,
+     "page": 43,
+     "kind": "bit_errors",
+     "value": 1
+    },
+    {
+     "row": 107373,
+     "block": 1677,
+     "page": 45,
+     "kind": "bit_errors",
+     "value": 1
+    },
+    {
+     "row": 125779,
+     "block": 1965,
+     "page": 19,
+     "kind": "bit_errors",
+     "value": 1
+    },
+    {
+     "row": 125781,
+     "block": 1965,
+     "page": 21,
+     "kind": "bit_errors",
+     "value": 1
+    }
+   ]
+  },
+  {
+   "name": "erase all (final)",
+   "timing": {
+    "T": 4,
+    "RL": 2,
+    "RH": 3,
+    "WL": 2,
+    "WH": 1,
+    "SD": 3
+   },
+   "pattern": "lfsr",
+   "units": 2048,
+   "wall_s": 9.47,
+   "active_s": 9.358,
+   "MBps": null,
+   "pct": {
+    "chip_busy": 99.1,
+    "data_bus": 0.0,
+    "cmd_addr": 0.0,
+    "host_wait": 0.8,
+    "other": 0.0
+   },
+   "err_bits": 0,
+   "err_bytes": 0,
+   "pages_with_errors": 0,
+   "max_bit_errors_in_a_page": 0,
+   "status_fail": 0,
+   "status_not_ready": 0,
+   "bytes_checked": 0,
+   "bytes_written": 0,
+   "tR": {
+    "n": 0,
+    "avg_us": null,
+    "max_us": null,
+    "min_us": null
+   },
+   "tPROG": {
+    "n": 0,
+    "avg_us": null,
+    "max_us": null,
+    "min_us": null
+   },
+   "tBERS": {
+    "n": 2048,
+    "avg_us": 4567.197602539062,
+    "max_us": 4568.95,
+    "min_us": 4565.11
+   },
+   "log": []
+  },
+  {
+   "name": "blank-check all (final)",
+   "timing": {
+    "T": 4,
+    "RL": 2,
+    "RH": 3,
+    "WL": 2,
+    "WH": 1,
+    "SD": 3
+   },
+   "pattern": "ff",
+   "units": 131072,
+   "wall_s": 32.22,
+   "active_s": 31.846,
+   "MBps": 17.912,
+   "pct": {
+    "chip_busy": 9.7,
+    "data_bus": 88.6,
+    "cmd_addr": 0.5,
+    "host_wait": 1.1,
+    "other": 0.2
+   },
+   "err_bits": 0,
+   "err_bytes": 0,
+   "pages_with_errors": 0,
+   "max_bit_errors_in_a_page": 0,
+   "status_fail": 0,
+   "status_not_ready": 0,
+   "bytes_checked": 570425344,
+   "bytes_written": 0,
+   "tR": {
+    "n": 131072,
+    "avg_us": 23.92391876220703,
+    "max_us": 23.94,
+    "min_us": 23.91
+   },
+   "tPROG": {
+    "n": 0,
+    "avg_us": null,
+    "max_us": null,
+    "min_us": null
+   },
+   "tBERS": {
+    "n": 0,
+    "avg_us": null,
+    "max_us": null,
+    "min_us": null
+   },
+   "log": []
+  }
+ ],
+ "finished": "2026-12-18 11:47:24"
+}
