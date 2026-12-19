@@ -1,0 +1,41 @@
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved. Copyright 2022-2026 Advanced Micro Devices, Inc. All Rights Reserved.
+---------------------------------------------------------------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2026.2 (lin64) Build 6713330 Sat Nov 07 07:29:37 UTC 2026
+| Date         : Fri Dec 18 12:17:26 2026
+| Host         : leif-tower running 64-bit Ubuntu 26.04.1 LTS
+| Command      : report_utilization -hierarchical -file util_hier.rpt
+| Design       : nandperf
+| Device       : xc7a35tftg256-1
+| Speed File   : -1
+| Design State : Routed
+---------------------------------------------------------------------------------------------------------------------------------------------
+
+Utilization Design Information
+
+Table of Contents
+-----------------
+1. Utilization by Hierarchy
+
+1. Utilization by Hierarchy
+---------------------------
+
++---------------+------------+------------+------------+---------+------+------+--------+--------+------------+
+|    Instance   |   Module   | Total LUTs | Logic LUTs | LUTRAMs | SRLs |  FFs | RAMB36 | RAMB18 | DSP Blocks |
++---------------+------------+------------+------------+---------+------+------+--------+--------+------------+
+| nandperf      |      (top) |       5533 |       5521 |      12 |    0 | 5040 |      5 |      5 |          1 |
+|   (nandperf)  |      (top) |          1 |          1 |       0 |    0 |    2 |      0 |      0 |          0 |
+|   u_ctrl      |  nand_ctrl |       3882 |       3870 |      12 |    0 | 3248 |      1 |      4 |          1 |
+|     (u_ctrl)  |  nand_ctrl |        521 |        521 |       0 |    0 | 1142 |      0 |      0 |          1 |
+|     u_ecc     | ecc_engine |       2819 |       2807 |      12 |    0 | 1090 |      0 |      0 |          0 |
+|       (u_ecc) | ecc_engine |       2514 |       2502 |      12 |    0 |  882 |      0 |      0 |          0 |
+|       u_enc   |   bch_enc8 |        165 |        165 |       0 |    0 |  104 |      0 |      0 |          0 |
+|       u_syn   |   bch_syn8 |        141 |        141 |       0 |    0 |  104 |      0 |      0 |          0 |
+|     u_macro   |  macro_gen |        197 |        197 |       0 |    0 |   52 |      1 |      0 |          0 |
+|     u_pb      |    pagebuf |         74 |         74 |       0 |    0 |    0 |      0 |      4 |          0 |
+|     u_perf    | perf_stats |        272 |        272 |       0 |    0 |  964 |      0 |      0 |          0 |
+|   u_opin      |  jtag_opin |         33 |         33 |       0 |    0 |   94 |      2 |      1 |          0 |
+|   u_stat      |  jtag_stat |       1604 |       1604 |       0 |    0 | 1672 |      0 |      0 |          0 |
++---------------+------------+------------+------------+---------+------+------+--------+--------+------------+
+* Note: The sum of lower-level cells may be larger than their parent cells total, due to cross-hierarchy LUT combining
+
+

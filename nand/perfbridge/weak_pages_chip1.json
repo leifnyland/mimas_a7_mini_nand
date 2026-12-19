@@ -1,0 +1,265 @@
+{
+ "633/42": [
+  {
+   "cycle": 0,
+   "block_err_bits": 0,
+   "page_err_bits": 0,
+   "st_fail": 0,
+   "positions": [],
+   "bits_per_544B_sector": {},
+   "one_to_zero": 0
+  },
+  {
+   "cycle": 1,
+   "block_err_bits": 0,
+   "page_err_bits": 0,
+   "st_fail": 0,
+   "positions": [],
+   "bits_per_544B_sector": {},
+   "one_to_zero": 0
+  },
+  {
+   "cycle": 2,
+   "block_err_bits": 0,
+   "page_err_bits": 0,
+   "st_fail": 0,
+   "positions": [],
+   "bits_per_544B_sector": {},
+   "one_to_zero": 0
+  }
+ ],
+ "631/3": [
+  {
+   "cycle": 0,
+   "block_err_bits": 16,
+   "page_err_bits": 1,
+   "st_fail": 0,
+   "positions": [
+    2349
+   ],
+   "bits_per_544B_sector": {
+    "4": 1
+   },
+   "one_to_zero": 1
+  },
+  {
+   "cycle": 1,
+   "block_err_bits": 16,
+   "page_err_bits": 1,
+   "st_fail": 0,
+   "positions": [
+    2349
+   ],
+   "bits_per_544B_sector": {
+    "4": 1
+   },
+   "one_to_zero": 1
+  },
+  {
+   "cycle": 2,
+   "block_err_bits": 16,
+   "page_err_bits": 1,
+   "st_fail": 0,
+   "positions": [
+    2349
+   ],
+   "bits_per_544B_sector": {
+    "4": 1
+   },
+   "one_to_zero": 1
+  }
+ ],
+ "631/5": [
+  {
+   "cycle": 0,
+   "block_err_bits": 16,
+   "page_err_bits": 1,
+   "st_fail": 0,
+   "positions": [
+    2349
+   ],
+   "bits_per_544B_sector": {
+    "4": 1
+   },
+   "one_to_zero": 1
+  },
+  {
+   "cycle": 1,
+   "block_err_bits": 16,
+   "page_err_bits": 1,
+   "st_fail": 0,
+   "positions": [
+    2349
+   ],
+   "bits_per_544B_sector": {
+    "4": 1
+   },
+   "one_to_zero": 1
+  },
+  {
+   "cycle": 2,
+   "block_err_bits": 16,
+   "page_err_bits": 1,
+   "st_fail": 0,
+   "positions": [
+    2349
+   ],
+   "bits_per_544B_sector": {
+    "4": 1
+   },
+   "one_to_zero": 1
+  }
+ ],
+ "631/11": [
+  {
+   "cycle": 0,
+   "block_err_bits": 16,
+   "page_err_bits": 1,
+   "st_fail": 0,
+   "positions": [
+    2349
+   ],
+   "bits_per_544B_sector": {
+    "4": 1
+   },
+   "one_to_zero": 1
+  },
+  {
+   "cycle": 1,
+   "block_err_bits": 16,
+   "page_err_bits": 1,
+   "st_fail": 0,
+   "positions": [
+    2349
+   ],
+   "bits_per_544B_sector": {
+    "4": 1
+   },
+   "one_to_zero": 1
+  },
+  {
+   "cycle": 2,
+   "block_err_bits": 16,
+   "page_err_bits": 1,
+   "st_fail": 0,
+   "positions": [
+    2349
+   ],
+   "bits_per_544B_sector": {
+    "4": 1
+   },
+   "one_to_zero": 1
+  }
+ ],
+ "631/13": [
+  {
+   "cycle": 0,
+   "block_err_bits": 16,
+   "page_err_bits": 1,
+   "st_fail": 0,
+   "positions": [
+    2349
+   ],
+   "bits_per_544B_sector": {
+    "4": 1
+   },
+   "one_to_zero": 1
+  },
+  {
+   "cycle": 1,
+   "block_err_bits": 16,
+   "page_err_bits": 1,
+   "st_fail": 0,
+   "positions": [
+    2349
+   ],
+   "bits_per_544B_sector": {
+    "4": 1
+   },
+   "one_to_zero": 1
+  },
+  {
+   "cycle": 2,
+   "block_err_bits": 16,
+   "page_err_bits": 1,
+   "st_fail": 0,
+   "positions": [
+    2349
+   ],
+   "bits_per_544B_sector": {
+    "4": 1
+   },
+   "one_to_zero": 1
+  }
+ ],
+ "233/49": [
+  {
+   "cycle": 0,
+   "block_err_bits": 1,
+   "page_err_bits": 1,
+   "st_fail": 0,
+   "positions": [
+    2957
+   ],
+   "bits_per_544B_sector": {
+    "5": 1
+   },
+   "one_to_zero": 0
+  },
+  {
+   "cycle": 1,
+   "block_err_bits": 1,
+   "page_err_bits": 1,
+   "st_fail": 0,
+   "positions": [
+    2957
+   ],
+   "bits_per_544B_sector": {
+    "5": 1
+   },
+   "one_to_zero": 0
+  },
+  {
+   "cycle": 2,
+   "block_err_bits": 1,
+   "page_err_bits": 1,
+   "st_fail": 0,
+   "positions": [
+    2957
+   ],
+   "bits_per_544B_sector": {
+    "5": 1
+   },
+   "one_to_zero": 0
+  }
+ ],
+ "2047/0": [
+  {
+   "cycle": 0,
+   "block_err_bits": 0,
+   "page_err_bits": 0,
+   "st_fail": 0,
+   "positions": [],
+   "bits_per_544B_sector": {},
+   "one_to_zero": 0
+  },
+  {
+   "cycle": 1,
+   "block_err_bits": 0,
+   "page_err_bits": 0,
+   "st_fail": 0,
+   "positions": [],
+   "bits_per_544B_sector": {},
+   "one_to_zero": 0
+  },
+  {
+   "cycle": 2,
+   "block_err_bits": 0,
+   "page_err_bits": 0,
+   "st_fail": 0,
+   "positions": [],
+   "bits_per_544B_sector": {},
+   "one_to_zero": 0
+  }
+ ]
+}

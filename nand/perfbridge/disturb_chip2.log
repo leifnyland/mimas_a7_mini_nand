@@ -1,0 +1,34 @@
+block  300          0 reads  err_bits     0  pages_err  0  max/page   0  hammered page 0  {}
+block  300       1000 reads  err_bits     0  pages_err  0  max/page   0  hammered page 0  {}
+block  300      10000 reads  err_bits     0  pages_err  0  max/page   0  hammered page 0  {}
+block  300      30000 reads  err_bits     0  pages_err  0  max/page   0  hammered page 0  {}
+block  300     100000 reads  err_bits     0  pages_err  0  max/page   0  hammered page 0  {}
+block  300     300000 reads  err_bits 14848  pages_err  1  max/page 14848  hammered page 0  {44: 255}
+block  300    1000000 reads  err_bits     0  pages_err  0  max/page   0  hammered page 0  {}
+block  300    2000000 reads  err_bits     0  pages_err  0  max/page   0  hammered page 0  {}
+block  300    5000000 reads  err_bits     0  pages_err  0  max/page   0  hammered page 0  {}
+block  300   10000000 reads  err_bits     0  pages_err  0  max/page   0  hammered page 0  {}
+block  300   20000000 reads  err_bits 14844  pages_err  1  max/page 14844  hammered page 0  {44: 255}
+block  100          0 reads  err_bits     3  pages_err  3  max/page   1  hammered page 0  {10: 1, 16: 1, 38: 1}
+block  100       1000 reads  err_bits 23047  pages_err  4  max/page 12407  hammered page 0  {10: 1, 16: 1, 36: 255, 38: 255}
+block  100      10000 reads  err_bits     4  pages_err  4  max/page   1  hammered page 0  {10: 1, 16: 1, 21: 1, 38: 1}
+block  100      30000 reads  err_bits     6  pages_err  5  max/page   2  hammered page 0  {10: 2, 16: 1, 21: 1, 29: 1, 38: 1}
+block  100     100000 reads  err_bits    10  pages_err  8  max/page   2  hammered page 0  {2: 1, 10: 2, 13: 1, 16: 1, 21: 2, 24: 1, 29: 1, 38: 1}
+block  100     300000 reads  err_bits 12438  pages_err 21  max/page 12406  hammered page 0  {2: 4, 4: 1, 6: 1, 10: 3, 12: 1, 13: 1, 16: 4, 19: 1}
+block  100    1000000 reads  err_bits   125  pages_err 46  max/page  10  hammered page 0  {2: 10, 3: 3, 4: 2, 6: 6, 7: 4, 8: 1, 9: 2, 10: 6}
+block  100    2000000 reads  err_bits   294  pages_err 58  max/page  17  hammered page 0  {2: 17, 3: 12, 4: 5, 5: 4, 6: 10, 7: 7, 8: 4, 9: 4}
+block  100    5000000 reads  err_bits   801  pages_err 62  max/page  44  hammered page 0  {0: 6, 1: 3, 2: 44, 3: 29, 4: 15, 5: 11, 6: 19, 7: 15}
+block  100   10000000 reads  err_bits  1605  pages_err 62  max/page  71  hammered page 0  {0: 17, 1: 11, 2: 71, 3: 51, 4: 24, 5: 26, 6: 30, 7: 30}
+block  100   20000000 reads  err_bits  3183  pages_err 62  max/page 125  hammered page 0  {0: 32, 1: 31, 2: 125, 3: 107, 4: 61, 5: 57, 6: 67, 7: 64}
+block  101          0 reads  err_bits     3  pages_err  3  max/page   1  hammered page 0  {47: 1, 48: 1, 53: 1}
+block  101       1000 reads  err_bits     4  pages_err  4  max/page   1  hammered page 0  {14: 1, 47: 1, 48: 1, 53: 1}
+block  101      10000 reads  err_bits     6  pages_err  6  max/page   1  hammered page 0  {10: 1, 11: 1, 14: 1, 47: 1, 48: 1, 53: 1}
+block  101      30000 reads  err_bits    11  pages_err 11  max/page   1  hammered page 0  {2: 1, 10: 1, 11: 1, 14: 1, 23: 1, 28: 1, 45: 1, 47: 1}
+block  101     100000 reads  err_bits    16  pages_err 13  max/page   3  hammered page 0  {2: 1, 9: 1, 10: 1, 11: 1, 14: 1, 23: 1, 24: 1, 28: 1}
+block  101     300000 reads  err_bits    46  pages_err 29  max/page   4  hammered page 0  {0: 3, 2: 2, 3: 1, 5: 1, 6: 2, 8: 2, 9: 1, 10: 2}
+block  101    1000000 reads  err_bits   145  pages_err 54  max/page   7  hammered page 0  {0: 4, 1: 1, 2: 2, 3: 6, 4: 2, 5: 3, 6: 3, 7: 1}
+block  101    2000000 reads  err_bits   315  pages_err 59  max/page  16  hammered page 0  {0: 7, 1: 3, 2: 16, 3: 13, 4: 4, 5: 8, 6: 6, 7: 4}
+block  101    5000000 reads  err_bits   880  pages_err 61  max/page  40  hammered page 0  {0: 11, 1: 8, 2: 40, 3: 27, 4: 19, 5: 16, 6: 14, 7: 11}
+block  101   10000000 reads  err_bits  1761  pages_err 62  max/page  64  hammered page 0  {0: 21, 1: 18, 2: 64, 3: 62, 4: 32, 5: 38, 6: 34, 7: 25}
+block  101   20000000 reads  err_bits  3462  pages_err 63  max/page 135  hammered page 1  {0: 41, 1: 33, 2: 115, 3: 119, 4: 69, 5: 75, 6: 69, 7: 50}
+saved disturb_chip2.json

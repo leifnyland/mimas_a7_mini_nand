@@ -1,0 +1,16 @@
+     10 cycles  tBERS 4267 us  tPROG 483 us  st_fail 0  errors {'100': (0, 0), '101': (0, 0)}
+    100 cycles  tBERS 4567 us  tPROG 473 us  st_fail 0  errors {'100': (0, 0), '101': (0, 0)}
+    300 cycles  tBERS 4567 us  tPROG 460 us  st_fail 0  errors {'100': (0, 0), '101': (0, 0)}
+   1000 cycles  tBERS 4567 us  tPROG 439 us  st_fail 0  errors {'100': (0, 0), '101': (0, 0)}
+   3000 cycles  tBERS 4568 us  tPROG 433 us  st_fail 0  errors {'100': (0, 0), '101': (0, 0)}
+  10000 cycles  tBERS 4915 us  tPROG 428 us  st_fail 0  errors {'100': (12407, 12407), '101': (15518, 15518)}
+  20000 cycles  tBERS 5647 us  tPROG 423 us  st_fail 0  errors {'100': (0, 0), '101': (0, 0)}
+  30000 cycles  tBERS 5648 us  tPROG 421 us  st_fail 0  errors {'100': (0, 0), '101': (0, 0)}
+  40000 cycles  tBERS 5648 us  tPROG 421 us  st_fail 0  errors {'100': (0, 0), '101': (0, 0)}
+  50000 cycles  tBERS 5649 us  tPROG 420 us  st_fail 0  errors {'100': (0, 0), '101': (0, 0)}
+  60000 cycles  tBERS 5648 us  tPROG 420 us  st_fail 0  errors {'100': (1, 1), '101': (1, 1)}
+  70000 cycles  tBERS 5648 us  tPROG 420 us  st_fail 0  errors {'100': (6, 1), '101': (1, 1)}
+  80000 cycles  tBERS 5647 us  tPROG 419 us  st_fail 0  errors {'100': (4, 1), '101': (15522, 15518)}
+  90000 cycles  tBERS 5647 us  tPROG 418 us  st_fail 0  errors {'100': (7, 1), '101': (2, 1)}
+ 100000 cycles  tBERS 5659 us  tPROG 418 us  st_fail 0  errors {'100': (6, 1), '101': (4, 1)}
+done 100000 cycles

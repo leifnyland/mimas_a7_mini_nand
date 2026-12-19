@@ -1,0 +1,388 @@
+{
+ "chip": "chip1",
+ "started": "2026-12-18 14:56:15",
+ "bbt": [
+  [
+   0,
+   4
+  ],
+  [
+   100,
+   3
+  ],
+  [
+   101,
+   3
+  ]
+ ],
+ "usable_blocks": 2045,
+ "phases": [
+  {
+   "name": "erase all logical blocks",
+   "units": 2048,
+   "wall_s": 9.4,
+   "active_s": 9.35,
+   "pct": {
+    "rb": 99.5,
+    "xfer": 0.0,
+    "ca": 0.0,
+    "ecc": 0.0,
+    "buf": 0.0,
+    "starve": 0.4,
+    "other": 0.0
+   },
+   "log": [],
+   "err_bits": 0,
+   "err_bytes": 0,
+   "pages_err": 0,
+   "page_err_max": 0,
+   "st_fail": 0,
+   "ecc_cw_corrected": 0,
+   "ecc_bits_corrected": 0,
+   "ecc_cw_uncorrectable": 0,
+   "ecc_pages_uncorrectable": 0,
+   "residual_bits": 0,
+   "residual_pages": 0,
+   "map_stop": 1,
+   "chk_bytes": 0,
+   "din_bytes": 0,
+   "tR": {
+    "n": 0,
+    "avg_us": null,
+    "max_us": null,
+    "min_us": null
+   },
+   "tPROG": {
+    "n": 0,
+    "avg_us": null,
+    "max_us": null,
+    "min_us": null
+   },
+   "tBERS": {
+    "n": 2045,
+    "avg_us": 4567.420826405868,
+    "max_us": 4569.29,
+    "min_us": 4565.67
+   },
+   "user_MBps": null
+  },
+  {
+   "name": "program all logical (ECC+scr)",
+   "units": 130880,
+   "wall_s": 96.8,
+   "active_s": 96.41,
+   "pct": {
+    "rb": 69.7,
+    "xfer": 17.7,
+    "ca": 0.2,
+    "ecc": 5.9,
+    "buf": 5.9,
+    "starve": 0.3,
+    "other": 0.3
+   },
+   "log": [],
+   "err_bits": 0,
+   "err_bytes": 0,
+   "pages_err": 0,
+   "page_err_max": 0,
+   "st_fail": 0,
+   "ecc_cw_corrected": 0,
+   "ecc_bits_corrected": 0,
+   "ecc_cw_uncorrectable": 0,
+   "ecc_pages_uncorrectable": 0,
+   "residual_bits": 0,
+   "residual_pages": 0,
+   "map_stop": 0,
+   "chk_bytes": 0,
+   "din_bytes": 569589760,
+   "tR": {
+    "n": 0,
+    "avg_us": null,
+    "max_us": null,
+    "min_us": null
+   },
+   "tPROG": {
+    "n": 130880,
+    "avg_us": 515.2206502139364,
+    "max_us": 591.35,
+    "min_us": 475.98
+   },
+   "tBERS": {
+    "n": 0,
+    "avg_us": null,
+    "max_us": null,
+    "min_us": null
+   },
+   "user_MBps": 5.56
+  },
+  {
+   "name": "read-check all logical (ECC+scr)",
+   "units": 130880,
+   "wall_s": 49.3,
+   "active_s": 48.91,
+   "pct": {
+    "rb": 6.3,
+    "xfer": 57.9,
+    "ca": 0.3,
+    "ecc": 11.6,
+    "buf": 23.2,
+    "starve": 0.6,
+    "other": 0.1
+   },
+   "log": [
+    {
+     "row": 14769,
+     "block": 230,
+     "page": 49,
+     "kind": "raw_bit_errors",
+     "value": 1
+    },
+    {
+     "row": 40193,
+     "block": 628,
+     "page": 1,
+     "kind": "raw_bit_errors",
+     "value": 1
+    },
+    {
+     "row": 40197,
+     "block": 628,
+     "page": 5,
+     "kind": "raw_bit_errors",
+     "value": 1
+    },
+    {
+     "row": 40203,
+     "block": 628,
+     "page": 11,
+     "kind": "raw_bit_errors",
+     "value": 1
+    },
+    {
+     "row": 40207,
+     "block": 628,
+     "page": 15,
+     "kind": "raw_bit_errors",
+     "value": 1
+    },
+    {
+     "row": 40211,
+     "block": 628,
+     "page": 19,
+     "kind": "raw_bit_errors",
+     "value": 1
+    },
+    {
+     "row": 40215,
+     "block": 628,
+     "page": 23,
+     "kind": "raw_bit_errors",
+     "value": 1
+    },
+    {
+     "row": 40217,
+     "block": 628,
+     "page": 25,
+     "kind": "raw_bit_errors",
+     "value": 1
+    },
+    {
+     "row": 40221,
+     "block": 628,
+     "page": 29,
+     "kind": "raw_bit_errors",
+     "value": 1
+    },
+    {
+     "row": 40227,
+     "block": 628,
+     "page": 35,
+     "kind": "raw_bit_errors",
+     "value": 1
+    },
+    {
+     "row": 40231,
+     "block": 628,
+     "page": 39,
+     "kind": "raw_bit_errors",
+     "value": 1
+    },
+    {
+     "row": 40233,
+     "block": 628,
+     "page": 41,
+     "kind": "raw_bit_errors",
+     "value": 1
+    },
+    {
+     "row": 40237,
+     "block": 628,
+     "page": 45,
+     "kind": "raw_bit_errors",
+     "value": 1
+    },
+    {
+     "row": 40241,
+     "block": 628,
+     "page": 49,
+     "kind": "raw_bit_errors",
+     "value": 1
+    },
+    {
+     "row": 40245,
+     "block": 628,
+     "page": 53,
+     "kind": "raw_bit_errors",
+     "value": 1
+    },
+    {
+     "row": 40251,
+     "block": 628,
+     "page": 59,
+     "kind": "raw_bit_errors",
+     "value": 1
+    },
+    {
+     "row": 40255,
+     "block": 628,
+     "page": 63,
+     "kind": "raw_bit_errors",
+     "value": 1
+    },
+    {
+     "row": 53360,
+     "block": 833,
+     "page": 48,
+     "kind": "raw_bit_errors",
+     "value": 1
+    },
+    {
+     "row": 103199,
+     "block": 1612,
+     "page": 31,
+     "kind": "raw_bit_errors",
+     "value": 1
+    },
+    {
+     "row": 107179,
+     "block": 1674,
+     "page": 43,
+     "kind": "raw_bit_errors",
+     "value": 1
+    },
+    {
+     "row": 125587,
+     "block": 1962,
+     "page": 19,
+     "kind": "raw_bit_errors",
+     "value": 1
+    }
+   ],
+   "err_bits": 21,
+   "err_bytes": 21,
+   "pages_err": 21,
+   "page_err_max": 1,
+   "st_fail": 0,
+   "ecc_cw_corrected": 21,
+   "ecc_bits_corrected": 21,
+   "ecc_cw_uncorrectable": 0,
+   "ecc_pages_uncorrectable": 0,
+   "residual_bits": 0,
+   "residual_pages": 0,
+   "map_stop": 0,
+   "chk_bytes": 555978240,
+   "din_bytes": 0,
+   "tR": {
+    "n": 130880,
+    "avg_us": 23.930249847188264,
+    "max_us": 23.94,
+    "min_us": 23.92
+   },
+   "tPROG": {
+    "n": 0,
+    "avg_us": null,
+    "max_us": null,
+    "min_us": null
+   },
+   "tBERS": {
+    "n": 0,
+    "avg_us": null,
+    "max_us": null,
+    "min_us": null
+   },
+   "user_MBps": 10.96
+  },
+  {
+   "name": "final erase all logical",
+   "units": 2048,
+   "wall_s": 9.4,
+   "active_s": 9.35,
+   "pct": {
+    "rb": 99.5,
+    "xfer": 0.0,
+    "ca": 0.0,
+    "ecc": 0.0,
+    "buf": 0.0,
+    "starve": 0.5,
+    "other": 0.0
+   },
+   "log": [],
+   "err_bits": 0,
+   "err_bytes": 0,
+   "pages_err": 0,
+   "page_err_max": 0,
+   "st_fail": 0,
+   "ecc_cw_corrected": 0,
+   "ecc_bits_corrected": 0,
+   "ecc_cw_uncorrectable": 0,
+   "ecc_pages_uncorrectable": 0,
+   "residual_bits": 0,
+   "residual_pages": 0,
+   "map_stop": 1,
+   "chk_bytes": 0,
+   "din_bytes": 0,
+   "tR": {
+    "n": 0,
+    "avg_us": null,
+    "max_us": null,
+    "min_us": null
+   },
+   "tPROG": {
+    "n": 0,
+    "avg_us": null,
+    "max_us": null,
+    "min_us": null
+   },
+   "tBERS": {
+    "n": 2045,
+    "avg_us": 4567.5595061124695,
+    "max_us": 4569.61,
+    "min_us": 4565.61
+   },
+   "user_MBps": null
+  }
+ ],
+ "bbt_stored_ok": true,
+ "after": {
+  "bbt_intact": true,
+  "retired_unchanged": {
+   "100": true,
+   "101": true
+  },
+  "note": "Original check used byte equality and reported False; recheck 15:14: pages 0/31/63 of blocks 100/101 still match the original LFSR data within 9-31 bits (read-disturb damage), read-to-read flicker 0-4 bits. Not erased or reprogrammed. Script now compares bit differences.",
+  "recheck_bits_vs_lfsr": {
+   "100": {
+    "0": 19,
+    "31": 9,
+    "63": 16
+   },
+   "101": {
+    "0": 27,
+    "31": 18,
+    "63": 30
+   }
+  }
+ },
+ "finished": "2026-12-18 14:59:02",
+ "log_rows_are": "logical (map) rows"
+}

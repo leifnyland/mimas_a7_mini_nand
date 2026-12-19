@@ -1,0 +1,36 @@
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved. Copyright 2022-2026 Advanced Micro Devices, Inc. All Rights Reserved.
+---------------------------------------------------------------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2026.2 (lin64) Build 6713330 Sat Nov 07 07:29:37 UTC 2026
+| Date         : Fri Dec 18 11:38:25 2026
+| Host         : leif-tower running 64-bit Ubuntu 26.04.1 LTS
+| Command      : report_utilization -hierarchical -file util_hier.rpt
+| Design       : nandperf
+| Device       : xc7a35tftg256-1
+| Speed File   : -1
+| Design State : Routed
+---------------------------------------------------------------------------------------------------------------------------------------------
+
+Utilization Design Information
+
+Table of Contents
+-----------------
+1. Utilization by Hierarchy
+
+1. Utilization by Hierarchy
+---------------------------
+
++--------------+------------+------------+------------+---------+------+------+--------+--------+------------+
+|   Instance   |   Module   | Total LUTs | Logic LUTs | LUTRAMs | SRLs |  FFs | RAMB36 | RAMB18 | DSP Blocks |
++--------------+------------+------------+------------+---------+------+------+--------+--------+------------+
+| nandperf     |      (top) |       2137 |       2137 |       0 |    0 | 3121 |      4 |      1 |          1 |
+|   (nandperf) |      (top) |          1 |          1 |       0 |    0 |    2 |      0 |      0 |          0 |
+|   u_ctrl     |  nand_ctrl |        837 |        837 |       0 |    0 | 1681 |      0 |      0 |          1 |
+|     (u_ctrl) |  nand_ctrl |        472 |        472 |       0 |    0 |  807 |      0 |      0 |          1 |
+|     u_macro  |  macro_gen |        105 |        105 |       0 |    0 |   38 |      0 |      0 |          0 |
+|     u_perf   | perf_stats |        261 |        261 |       0 |    0 |  836 |      0 |      0 |          0 |
+|   u_opin     |  jtag_opin |         32 |         32 |       0 |    0 |   94 |      2 |      1 |          0 |
+|   u_stat     |  jtag_stat |       1253 |       1253 |       0 |    0 | 1320 |      0 |      0 |          0 |
++--------------+------------+------------+------------+---------+------+------+--------+--------+------------+
+* Note: The sum of lower-level cells may be larger than their parent cells total, due to cross-hierarchy LUT combining
+
+

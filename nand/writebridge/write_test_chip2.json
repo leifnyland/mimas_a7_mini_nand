@@ -1,0 +1,132 @@
+{
+ "chip": "chip2",
+ "block": 2000,
+ "started": "2026-12-17 21:22:18",
+ "steps": [
+  {
+   "name": "write bridge loaded, no violation",
+   "ok": true,
+   "wbridge": 1,
+   "viol": 0,
+   "wp_n": 0
+  },
+  {
+   "name": "chip ID",
+   "ok": true,
+   "id": "cddc00a262"
+  },
+  {
+   "name": "Unique ID matches chip2",
+   "ok": true,
+   "uid": "414141414857303030000d0300240014"
+  },
+  {
+   "name": "block in allowed range, not factory bad",
+   "ok": true,
+   "block": 2000,
+   "bad_list": 0
+  },
+  {
+   "name": "bad-block markers still FF",
+   "ok": true,
+   "marks": [
+    "0xff",
+    "0xff",
+    "0xff"
+   ]
+  },
+  {
+   "name": "snapshot (pre-erase)",
+   "ok": true,
+   "blank_pages": 5
+  },
+  {
+   "name": "erase block 2000",
+   "ok": true,
+   "status": "0xc0",
+   "tBERS_us": 3292.42
+  },
+  {
+   "name": "blank after erase",
+   "ok": true,
+   "nonFF_bits": [
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "name": "program page 0",
+   "ok": true,
+   "status": "0xc0",
+   "tPROG_us": 446.22
+  },
+  {
+   "name": "program page 1",
+   "ok": true,
+   "status": "0xc0",
+   "tPROG_us": 456.21
+  },
+  {
+   "name": "program page 2",
+   "ok": true,
+   "status": "0xc0",
+   "tPROG_us": 443.98
+  },
+  {
+   "name": "program page 3",
+   "ok": true,
+   "status": "0xc0",
+   "tPROG_us": 384.11
+  },
+  {
+   "name": "read back programmed pages",
+   "ok": true,
+   "bit_errors": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "name": "next page still blank",
+   "ok": true,
+   "nonFF_bits": 0
+  },
+  {
+   "name": "neighbour blocks unchanged",
+   "ok": true,
+   "rows": [
+    127936,
+    128064
+   ]
+  },
+  {
+   "name": "final erase",
+   "ok": true,
+   "status": "0xc0",
+   "tBERS_us": 3328.97
+  },
+  {
+   "name": "blank after final erase",
+   "ok": true,
+   "nonFF_bits": [
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "name": "WP# low again, no violation",
+   "ok": true,
+   "wp_n": 0,
+   "viol": 0
+  }
+ ],
+ "result": "PASS"
+}
