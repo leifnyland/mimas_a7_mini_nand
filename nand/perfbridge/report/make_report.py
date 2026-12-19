@@ -53,7 +53,7 @@ def page(pdf, n, title, kicker, figs):
     return fig
 
 
-def tile(fig, x, y, w, h, value, unit, label, sub=None):
+def tile(fig, x, y, w, h, value, unit, label, sub=None, note=None):
     fig.patches.append(FancyBboxPatch((x, y), w, h, boxstyle="round,pad=0,rounding_size=0.008",
                                       transform=fig.transFigure, fc=TILE, ec="none"))
     fig.text(x + 0.014, y + h - 0.022, label, fontsize=7.5, color=INK2, va="top")
@@ -63,6 +63,8 @@ def tile(fig, x, y, w, h, value, unit, label, sub=None):
     fig.text(bb.x1 + 0.005, y + h * 0.36, unit, fontsize=9, color=INK2, va="baseline")
     if sub:
         fig.text(x + 0.014, y + 0.012, sub, fontsize=6.8, color=INK2, va="bottom")
+    if note:
+        fig.text(x + w - 0.012, y + h - 0.022, note, fontsize=6.5, color=INK3, style="italic", va="top", ha="right")
 
 
 def table(fig, x, y_top, widths, rows, header=True, size=8, lh=0.0215, colors=None, align=None):
@@ -142,6 +144,7 @@ PAGE_BITS = 4352 * 8
 BLOCK_BITS = 64 * PAGE_BITS
 
 ph = {p["name"]: p for p in fc1["phases"]}
+BOM_USD = 174      # Mimas A7 Mini + one NAND chip
 USER = 4096 / 4352   # fullchip.py counts all 4352 bytes of a page; report user data (4096) everywhere
 raw_read50 = ph["read-check all (fast)"]["MBps"] * USER
 raw_read100 = ph["read-check all (safe)"]["MBps"] * USER
@@ -215,7 +218,8 @@ y = para(f, ML, y, "FORESEE FSNS8B004G NAND flash (512 MB) driven directly by a 
 y -= 0.015
 tw, th, gap = (CW - 3 * 0.012) / 4, 0.088, 0.012
 tiles = [
-    ("%.1f" % read25, "MB/s", "Read speed", "chip 2, 25 ns per byte (was %.1f at 40 ns)" % read40),
+    ("%.1f" % read25, "MB/s", "Read speed", "chip 2, 25 ns per byte (was %.1f at 40 ns)" % read40,
+     "%.2f GB/s per $1k" % (read25 / 1000 / (BOM_USD / 1000))),
     ("%.1f" % write15, "MB/s", "Write speed", "chip 2, 15 ns per byte (was %.1f at 30 ns)" % raw_prog),
     ("%.1f" % erase_s, "s", "Erase the whole chip", "%.2f ms per block" % (tBERS0 / 1000)),
     ("0", "bits", "Errors left after correction", "%d wrong bits found and fixed" % sum(wc_bits)),
