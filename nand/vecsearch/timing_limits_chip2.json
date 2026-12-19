@@ -1,0 +1,106 @@
+{
+ "read20": [
+  {
+   "RL": 5,
+   "sample": 10,
+   "XD": 0,
+   "MBps": 36.46,
+   "err_bits": 4455581,
+   "pages": 256
+  },
+  {
+   "RL": 5,
+   "sample": 15,
+   "XD": 0,
+   "MBps": 36.46,
+   "err_bits": 4457155,
+   "pages": 256
+  },
+  {
+   "RL": 5,
+   "sample": 15,
+   "XD": 1,
+   "MBps": 36.47,
+   "err_bits": 1,
+   "pages": 1
+  },
+  {
+   "RL": 5,
+   "sample": 15,
+   "XD": 2,
+   "MBps": 36.46,
+   "err_bits": 44133,
+   "pages": 256
+  },
+  {
+   "RL": 10,
+   "sample": 10,
+   "XD": 0,
+   "MBps": 36.46,
+   "err_bits": 4452480,
+   "pages": 256
+  },
+  {
+   "RL": 10,
+   "sample": 15,
+   "XD": 0,
+   "MBps": 36.46,
+   "err_bits": 4452480,
+   "pages": 256
+  },
+  {
+   "RL": 10,
+   "sample": 15,
+   "XD": 1,
+   "MBps": 36.46,
+   "err_bits": 29877,
+   "pages": 256
+  },
+  {
+   "RL": 10,
+   "sample": 15,
+   "XD": 2,
+   "MBps": 36.47,
+   "err_bits": 0,
+   "pages": 0
+  },
+  {
+   "RL": 15,
+   "sample": 10,
+   "XD": 0,
+   "MBps": 36.46,
+   "err_bits": 4298387,
+   "pages": 256
+  },
+  {
+   "RL": 15,
+   "sample": 15,
+   "XD": 0,
+   "MBps": 36.46,
+   "err_bits": 4293692,
+   "pages": 256
+  },
+  {
+   "RL": 15,
+   "sample": 15,
+   "XD": 1,
+   "MBps": 36.46,
+   "err_bits": 160446,
+   "pages": 256
+  },
+  {
+   "RL": 15,
+   "sample": 15,
+   "XD": 2,
+   "MBps": 36.47,
+   "err_bits": 182078,
+   "pages": 21
+  }
+ ],
+ "read25_full": null,
+ "write10": {
+  "MBps": 8.882,
+  "st_fail": 0,
+  "err_bits": 1113972
+ }
+}

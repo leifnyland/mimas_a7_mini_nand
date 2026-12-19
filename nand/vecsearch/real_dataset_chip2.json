@@ -1,0 +1,31 @@
+{
+ "blocks": 64,
+ "start_block": 1000,
+ "vectors": 65536,
+ "write_s": 20.1,
+ "write_MBps": 0.833,
+ "status_failures": 0,
+ "readback_pages_differ": 0,
+ "runs": [
+  {
+   "mode": "l2",
+   "NQ": 200,
+   "scan_s": 1.049,
+   "MBps": 15.99,
+   "dropped": 0,
+   "topk_mismatch": 0,
+   "source_is_top1": 200,
+   "top10_same_cluster_pct": 100.0
+  },
+  {
+   "mode": "dot",
+   "NQ": 200,
+   "scan_s": 1.047,
+   "MBps": 16.02,
+   "dropped": 0,
+   "topk_mismatch": 0,
+   "source_is_top1": 200,
+   "top10_same_cluster_pct": 100.0
+  }
+ ]
+}

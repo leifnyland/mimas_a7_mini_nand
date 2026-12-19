@@ -1,0 +1,43 @@
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved. Copyright 2022-2026 Advanced Micro Devices, Inc. All Rights Reserved.
+---------------------------------------------------------------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2026.2 (lin64) Build 6713330 Sat Nov 07 07:29:37 UTC 2026
+| Date         : Fri Dec 18 20:36:26 2026
+| Host         : leif-tower running 64-bit Ubuntu 26.04.1 LTS
+| Command      : report_utilization -hierarchical -file util_hier.rpt
+| Design       : vecsearch
+| Device       : xc7a35tftg256-1
+| Speed File   : -1
+| Design State : Routed
+---------------------------------------------------------------------------------------------------------------------------------------------
+
+Utilization Design Information
+
+Table of Contents
+-----------------
+1. Utilization by Hierarchy
+
+1. Utilization by Hierarchy
+---------------------------
+
++---------------+------------+------------+------------+---------+------+-------+--------+--------+------------+
+|    Instance   |   Module   | Total LUTs | Logic LUTs | LUTRAMs | SRLs |  FFs  | RAMB36 | RAMB18 | DSP Blocks |
++---------------+------------+------------+------------+---------+------+-------+--------+--------+------------+
+| vecsearch     |      (top) |      10491 |      10075 |     396 |   20 | 12744 |     33 |      6 |         65 |
+|   (vecsearch) |      (top) |          1 |          1 |       0 |    0 |   150 |      0 |      0 |          0 |
+|   u_ctrl      |  nand_ctrl |       8843 |       8427 |     396 |   20 | 10795 |     29 |      5 |         65 |
+|     (u_ctrl)  |  nand_ctrl |        625 |        625 |       0 |    0 |  1249 |      0 |      0 |          1 |
+|     u_ecc     | ecc_engine |       2811 |       2799 |      12 |    0 |  1092 |      0 |      0 |          0 |
+|       (u_ecc) | ecc_engine |       2507 |       2495 |      12 |    0 |   884 |      0 |      0 |          0 |
+|       u_enc   |   bch_enc8 |        165 |        165 |       0 |    0 |   104 |      0 |      0 |          0 |
+|       u_syn   |   bch_syn8 |        140 |        140 |       0 |    0 |   104 |      0 |      0 |          0 |
+|     u_macro   |  macro_gen |        199 |        199 |       0 |    0 |    52 |      1 |      0 |          0 |
+|     u_pb      |    pagebuf |         76 |         76 |       0 |    0 |     0 |      0 |      4 |          0 |
+|     u_perf    | perf_stats |        269 |        269 |       0 |    0 |   964 |      0 |      0 |          0 |
+|     u_sc      |     vscore |       4867 |       4463 |     384 |   20 |  7438 |     28 |      1 |         64 |
+|       (u_sc)  |     vscore |       4867 |       4463 |     384 |   20 |  7438 |     28 |      1 |          0 |
+|   u_opin      |  jtag_opin |         28 |         28 |       0 |    0 |    94 |      2 |      1 |          0 |
+|   u_stat      |  jtag_stat |       1604 |       1604 |       0 |    0 |  1672 |      0 |      0 |          0 |
++---------------+------------+------------+------------+---------+------+-------+--------+--------+------------+
+* Note: The sum of lower-level cells may be larger than their parent cells total, due to cross-hierarchy LUT combining
+
+
