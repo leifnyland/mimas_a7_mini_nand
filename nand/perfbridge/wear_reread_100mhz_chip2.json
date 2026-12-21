@@ -1,0 +1,30 @@
+{
+ "FAST 50ns RL20 (wear test) blk100": {
+  "reads": 200,
+  "min_bits": 1248,
+  "max_bits": 1339,
+  "reads_over_5000": 0,
+  "big_pages": {}
+ },
+ "FAST 50ns RL20 (wear test) blk101": {
+  "reads": 200,
+  "min_bits": 1357,
+  "max_bits": 1435,
+  "reads_over_5000": 0,
+  "big_pages": {}
+ },
+ "100ns blk100": {
+  "reads": 200,
+  "min_bits": 1277,
+  "max_bits": 1341,
+  "reads_over_5000": 0,
+  "big_pages": {}
+ },
+ "100ns blk101": {
+  "reads": 200,
+  "min_bits": 1358,
+  "max_bits": 1457,
+  "reads_over_5000": 0,
+  "big_pages": {}
+ }
+}

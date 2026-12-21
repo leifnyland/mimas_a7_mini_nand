@@ -128,6 +128,8 @@ ecc = {c: J("ecc_hw_results_%s.json" % c) for c in ("chip1", "chip2")}
 scr = {c: J("scramble_results_%s.json" % c) for c in ("chip1", "chip2")}
 sweep = J("sweep_results.json")
 glitch = J("glitch_chip2.json")
+idle = J("idle_recheck_chip2.json")              # chip 2 worn blocks re-read after 3 days powered off
+reread = [J("wear_reread_%s_chip2.json" % k) for k in ("100mhz", "200mhz")]
 VS = os.path.join(D, "..", "vecsearch")
 vs_full = json.load(open(os.path.join(VS, "bench_full_chip2.json")))
 vs_sweep = json.load(open(os.path.join(VS, "bench_sweep_chip2.json")))
@@ -206,6 +208,10 @@ for c in dist:
 worn, worst = np.array(worn, float), np.array(worst, float)
 fresh_max = max(0 if is_glitch(r) else r["err_bits"] for c in dist for r in dist[c]["blocks"]["300"])
 i1M = reads.index(1000000)
+idle_before = np.mean([dist["chip2"]["blocks"][b][-1]["err_bits"] for b in ("100", "101")])
+idle_after = np.mean([idle[b]["now_bits"] for b in ("100", "101")])
+idle_leak = sum(idle[b]["zero_to_one"] for b in ("100", "101"))
+reread_n = sum(v["reads"] for r in reread for v in r.values())
 
 # ---------- build ----------
 figs = []
@@ -412,14 +418,17 @@ for xx, v in zip(xi, m):
 ax.set_xticks(xi); ax.set_xticklabels([("%dk" % (c // 1000)) if c >= 1000 else str(c) for c in cps], fontsize=6.5)
 ax.set_xlabel("erase + write cycles completed")
 ax.set_ylabel("wrong bits per block"); ax.set_ylim(0, max(6, np.nanmax(m) + 1.2)); ax.grid(axis="x", visible=False)
-ax_title(ax, "Raw bit errors through the wear test", "before correction · one block = 2.2 M bits · average of 4 blocks")
+ax_title(ax, "Raw bit errors through the wear test", "before correction · one block = 2.2 M bits · average of 4 blocks · 2 spikes left out")
 yy = 0.265
 para(f, ML + CW * 0.63, yy, "What it shows", size=9.5, width=40)
 para(f, ML + CW * 0.63, yy - 0.022,
      "• 0 failed erases or writes in 400 000 cycles\n\n"
      "• %.1f wrong bits per block at 100k, all single bits; ECC fixes 8 per 512 B\n\n"
-     "• Erase %+.0f %% slower; chip 1 slowed after 60k, chip 2 stayed flat"
-     % (end_bits, 100 * (end_tB * 1000 / tBERS0 - 1)), size=7.8, color=INK2, width=40)
+     "• Erase %+.0f %% slower; chip 1 slowed after 60k, chip 2 stayed flat\n\n"
+     "• Left out: 2 chip 2 readings with one page at 12-16k wrong bits (10k, 80k). "
+     "%s later re-reads didn't repeat it; likely a dropped byte"
+     % (end_bits, 100 * (end_tB * 1000 / tBERS0 - 1), format(reread_n, ",").replace(",", "\u00a0")),
+     size=7.8, color=INK2, width=40)
 
 # ===== page 5: read disturb =====
 f = page(None, 4, "Read disturb: does reading one page damage its neighbours?", "Read disturb test", figs)
@@ -431,6 +440,9 @@ ax.fill_between(xs, np.maximum(lo, 0.8), hi, color=S1, alpha=0.15, lw=0, label="
 ax.plot(xs, np.maximum(mu, 0.8), "o-", color=S1, lw=2, ms=5, mec="white", mew=1, label="worn blocks (100k cycles), average")
 ax.set_xscale("log"); ax.set_yscale("log"); ax.set_ylim(0.8, 5000); plain_log(ax)
 ax.set_xlabel("times page 32 was read (log scale)"); ax.set_ylabel("wrong bits in the other 63 pages (log)")
+ax.plot([reads[-1]], [idle_after], "o", ms=6, mfc="white", mec=S2, mew=1.6, label="chip 2 worn blocks after 3 days powered off", zorder=5)
+ax.annotate("", (reads[-1], idle_after * 1.08), (reads[-1], idle_before * 0.92),
+            arrowprops=dict(arrowstyle="->", color=S2, lw=1))
 ax.legend(loc="upper left")
 ax.text(1.2e3, 1.25, "new blocks: 0 wrong bits at every point, up to 20 M reads", fontsize=7.5, color=S2, weight="bold")
 ax_title(ax, "Worn blocks collect errors from reads; new blocks don't", "raw bit errors before correction")
@@ -438,8 +450,11 @@ para(f, ML + CW * 0.65, 0.8, "What it shows", size=9.5, width=40)
 para(f, ML + CW * 0.65, 0.778,
      "• New blocks: 0 wrong bits after 20 M reads\n\n"
      "• Worn blocks: ~%.0f wrong bits at 1 M reads, ~%.0f at 20 M\n\n"
-     "• Chip 2 ~25 %% worse than chip 1"
-     % (np.nanmean(worn[:, i1M]), np.nanmean(worn[:, -1])), size=7.8, color=INK2, width=40)
+     "• Chip 2 ~25 %% worse than chip 1\n\n"
+     "• Errors partly heal at rest: after 3 days powered off, chip 2's worn blocks fell from ~%s to ~%s wrong bits. "
+     "All were extra charge (1 read as 0); %d bit leaked the other way, so stored data was not fading"
+     % (np.nanmean(worn[:, i1M]), np.nanmean(worn[:, -1]), format(round(idle_before, -2), ",.0f").replace(",", " "),
+        format(round(idle_after, -1), ",.0f").replace(",", " "), idle_leak), size=7.8, color=INK2, width=40)
 
 ax = f.add_axes([ML + 0.06, 0.13, CW * 0.54, 0.27])
 wv = worst[:, 1:]
