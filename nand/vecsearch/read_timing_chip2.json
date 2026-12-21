@@ -1,0 +1,8 @@
+{
+ "note": "chip 2, logical rows 0-255 (LFSR data, 1 MB), read-check with the FPGA checker, each setting run as listed (2026-12-18, smoke tests in this folder). Errors identical on repeat runs.",
+ "runs": [
+  {"setting": "40 ns, RE# low 20 / high 20 (RL=2 RH=2 SD=3)", "pages": 256, "repeats": 2, "pages_with_errors": 16, "err_bits": 120839},
+  {"setting": "40 ns, RE# low 10 / high 30 (RL=1 RH=3 SD=3)", "pages": 256, "repeats": 1, "pages_with_errors": 0, "err_bits": 0},
+  {"setting": "50 ns, RE# low 20 / high 30 (RL=2 RH=3 SD=3)", "pages": 256, "repeats": 1, "pages_with_errors": 0, "err_bits": 0}
+ ]
+}

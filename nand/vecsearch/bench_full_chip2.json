@@ -1,0 +1,1219 @@
+{
+ "chip": "chip2",
+ "logical_blocks": 2045,
+ "started": "2026-12-18 20:41:29",
+ "runs": [
+  {
+   "D": 256,
+   "NQ": 248,
+   "VPP": 16,
+   "pages": 130880,
+   "vectors_scored": 2094080,
+   "vectors_dropped": 0,
+   "seconds": 24.767,
+   "MBps": 21.645,
+   "engine_busy_pct": 83.87,
+   "min_slack_cycles": 30,
+   "GMACps": 5.368,
+   "raw_err_bits": 37,
+   "pages_with_raw_errors": 37,
+   "tR_avg_us": 23.941522845354527,
+   "name": "dot",
+   "mode": "dot",
+   "read": "40ns",
+   "wall_s": 25.0,
+   "host_numpy_s": 8.9,
+   "topk_queries_mismatched": 0,
+   "hits": 992,
+   "hits_expected": 992,
+   "hits_match": true,
+   "example_q0": [
+    [
+     425959,
+     22367,
+     12
+    ],
+    [
+     406832,
+     15435,
+     14
+    ],
+    [
+     401562,
+     94665,
+     14
+    ]
+   ],
+   "raw_err_log": [
+    {
+     "row": 4736,
+     "block": 74,
+     "page": 0,
+     "kind": "raw_bit_errors",
+     "value": 1
+    },
+    {
+     "row": 4741,
+     "block": 74,
+     "page": 5,
+     "kind": "raw_bit_errors",
+     "value": 1
+    },
+    {
+     "row": 4742,
+     "block": 74,
+     "page": 6,
+     "kind": "raw_bit_errors",
+     "value": 1
+    },
+    {
+     "row": 4743,
+     "block": 74,
+     "page": 7,
+     "kind": "raw_bit_errors",
+     "value": 1
+    },
+    {
+     "row": 4745,
+     "block": 74,
+     "page": 9,
+     "kind": "raw_bit_errors",
+     "value": 1
+    },
+    {
+     "row": 4746,
+     "block": 74,
+     "page": 10,
+     "kind": "raw_bit_errors",
+     "value": 1
+    },
+    {
+     "row": 4747,
+     "block": 74,
+     "page": 11,
+     "kind": "raw_bit_errors",
+     "value": 1
+    },
+    {
+     "row": 4748,
+     "block": 74,
+     "page": 12,
+     "kind": "raw_bit_errors",
+     "value": 1
+    },
+    {
+     "row": 4753,
+     "block": 74,
+     "page": 17,
+     "kind": "raw_bit_errors",
+     "value": 1
+    },
+    {
+     "row": 4754,
+     "block": 74,
+     "page": 18,
+     "kind": "raw_bit_errors",
+     "value": 1
+    },
+    {
+     "row": 4755,
+     "block": 74,
+     "page": 19,
+     "kind": "raw_bit_errors",
+     "value": 1
+    },
+    {
+     "row": 4756,
+     "block": 74,
+     "page": 20,
+     "kind": "raw_bit_errors",
+     "value": 1
+    },
+    {
+     "row": 4760,
+     "block": 74,
+     "page": 24,
+     "kind": "raw_bit_errors",
+     "value": 1
+    },
+    {
+     "row": 4765,
+     "block": 74,
+     "page": 29,
+     "kind": "raw_bit_errors",
+     "value": 1
+    },
+    {
+     "row": 4766,
+     "block": 74,
+     "page": 30,
+     "kind": "raw_bit_errors",
+     "value": 1
+    },
+    {
+     "row": 4767,
+     "block": 74,
+     "page": 31,
+     "kind": "raw_bit_errors",
+     "value": 1
+    },
+    {
+     "row": 4770,
+     "block": 74,
+     "page": 34,
+     "kind": "raw_bit_errors",
+     "value": 1
+    },
+    {
+     "row": 4775,
+     "block": 74,
+     "page": 39,
+     "kind": "raw_bit_errors",
+     "value": 1
+    },
+    {
+     "row": 4779,
+     "block": 74,
+     "page": 43,
+     "kind": "raw_bit_errors",
+     "value": 1
+    },
+    {
+     "row": 4782,
+     "block": 74,
+     "page": 46,
+     "kind": "raw_bit_errors",
+     "value": 1
+    },
+    {
+     "row": 4787,
+     "block": 74,
+     "page": 51,
+     "kind": "raw_bit_errors",
+     "value": 1
+    },
+    {
+     "row": 4790,
+     "block": 74,
+     "page": 54,
+     "kind": "raw_bit_errors",
+     "value": 1
+    },
+    {
+     "row": 4794,
+     "block": 74,
+     "page": 58,
+     "kind": "raw_bit_errors",
+     "value": 1
+    },
+    {
+     "row": 4799,
+     "block": 74,
+     "page": 63,
+     "kind": "raw_bit_errors",
+     "value": 1
+    },
+    {
+     "row": 33859,
+     "block": 529,
+     "page": 3,
+     "kind": "raw_bit_errors",
+     "value": 1
+    },
+    {
+     "row": 40951,
+     "block": 639,
+     "page": 55,
+     "kind": "raw_bit_errors",
+     "value": 1
+    },
+    {
+     "row": 40953,
+     "block": 639,
+     "page": 57,
+     "kind": "raw_bit_errors",
+     "value": 1
+    },
+    {
+     "row": 41203,
+     "block": 643,
+     "page": 51,
+     "kind": "raw_bit_errors",
+     "value": 1
+    },
+    {
+     "row": 55470,
+     "block": 866,
+     "page": 46,
+     "kind": "raw_bit_errors",
+     "value": 1
+    },
+    {
+     "row": 55472,
+     "block": 866,
+     "page": 48,
+     "kind": "raw_bit_errors",
+     "value": 1
+    },
+    {
+     "row": 75942,
+     "block": 1186,
+     "page": 38,
+     "kind": "raw_bit_errors",
+     "value": 1
+    },
+    {
+     "row": 83318,
+     "block": 1301,
+     "page": 54,
+     "kind": "raw_bit_errors",
+     "value": 1
+    },
+    {
+     "row": 83320,
+     "block": 1301,
+     "page": 56,
+     "kind": "raw_bit_errors",
+     "value": 1
+    },
+    {
+     "row": 112449,
+     "block": 1757,
+     "page": 1,
+     "kind": "raw_bit_errors",
+     "value": 1
+    },
+    {
+     "row": 112712,
+     "block": 1761,
+     "page": 8,
+     "kind": "raw_bit_errors",
+     "value": 1
+    },
+    {
+     "row": 116404,
+     "block": 1818,
+     "page": 52,
+     "kind": "raw_bit_errors",
+     "value": 1
+    },
+    {
+     "row": 116406,
+     "block": 1818,
+     "page": 54,
+     "kind": "raw_bit_errors",
+     "value": 1
+    }
+   ]
+  },
+  {
+   "D": 256,
+   "NQ": 248,
+   "VPP": 16,
+   "pages": 130880,
+   "vectors_scored": 2094080,
+   "vectors_dropped": 0,
+   "seconds": 24.7672,
+   "MBps": 21.645,
+   "engine_busy_pct": 83.87,
+   "min_slack_cycles": 30,
+   "GMACps": 5.368,
+   "raw_err_bits": 37,
+   "pages_with_raw_errors": 37,
+   "tR_avg_us": 23.942631952933983,
+   "name": "l2",
+   "mode": "l2",
+   "read": "40ns",
+   "wall_s": 25.0,
+   "host_numpy_s": 9.4,
+   "topk_queries_mismatched": 0,
+   "hits": 992,
+   "hits_expected": 992,
+   "hits_match": true,
+   "example_q0": [
+    [
+     -530644,
+     85330,
+     14
+    ],
+    [
+     -545814,
+     71983,
+     8
+    ],
+    [
+     -567376,
+     120302,
+     11
+    ]
+   ],
+   "raw_err_log": [
+    {
+     "row": 4736,
+     "block": 74,
+     "page": 0,
+     "kind": "raw_bit_errors",
+     "value": 1
+    },
+    {
+     "row": 4741,
+     "block": 74,
+     "page": 5,
+     "kind": "raw_bit_errors",
+     "value": 1
+    },
+    {
+     "row": 4742,
+     "block": 74,
+     "page": 6,
+     "kind": "raw_bit_errors",
+     "value": 1
+    },
+    {
+     "row": 4743,
+     "block": 74,
+     "page": 7,
+     "kind": "raw_bit_errors",
+     "value": 1
+    },
+    {
+     "row": 4745,
+     "block": 74,
+     "page": 9,
+     "kind": "raw_bit_errors",
+     "value": 1
+    },
+    {
+     "row": 4746,
+     "block": 74,
+     "page": 10,
+     "kind": "raw_bit_errors",
+     "value": 1
+    },
+    {
+     "row": 4747,
+     "block": 74,
+     "page": 11,
+     "kind": "raw_bit_errors",
+     "value": 1
+    },
+    {
+     "row": 4748,
+     "block": 74,
+     "page": 12,
+     "kind": "raw_bit_errors",
+     "value": 1
+    },
+    {
+     "row": 4753,
+     "block": 74,
+     "page": 17,
+     "kind": "raw_bit_errors",
+     "value": 1
+    },
+    {
+     "row": 4754,
+     "block": 74,
+     "page": 18,
+     "kind": "raw_bit_errors",
+     "value": 1
+    },
+    {
+     "row": 4755,
+     "block": 74,
+     "page": 19,
+     "kind": "raw_bit_errors",
+     "value": 1
+    },
+    {
+     "row": 4756,
+     "block": 74,
+     "page": 20,
+     "kind": "raw_bit_errors",
+     "value": 1
+    },
+    {
+     "row": 4760,
+     "block": 74,
+     "page": 24,
+     "kind": "raw_bit_errors",
+     "value": 1
+    },
+    {
+     "row": 4765,
+     "block": 74,
+     "page": 29,
+     "kind": "raw_bit_errors",
+     "value": 1
+    },
+    {
+     "row": 4766,
+     "block": 74,
+     "page": 30,
+     "kind": "raw_bit_errors",
+     "value": 1
+    },
+    {
+     "row": 4767,
+     "block": 74,
+     "page": 31,
+     "kind": "raw_bit_errors",
+     "value": 1
+    },
+    {
+     "row": 4770,
+     "block": 74,
+     "page": 34,
+     "kind": "raw_bit_errors",
+     "value": 1
+    },
+    {
+     "row": 4775,
+     "block": 74,
+     "page": 39,
+     "kind": "raw_bit_errors",
+     "value": 1
+    },
+    {
+     "row": 4779,
+     "block": 74,
+     "page": 43,
+     "kind": "raw_bit_errors",
+     "value": 1
+    },
+    {
+     "row": 4782,
+     "block": 74,
+     "page": 46,
+     "kind": "raw_bit_errors",
+     "value": 1
+    },
+    {
+     "row": 4787,
+     "block": 74,
+     "page": 51,
+     "kind": "raw_bit_errors",
+     "value": 1
+    },
+    {
+     "row": 4790,
+     "block": 74,
+     "page": 54,
+     "kind": "raw_bit_errors",
+     "value": 1
+    },
+    {
+     "row": 4794,
+     "block": 74,
+     "page": 58,
+     "kind": "raw_bit_errors",
+     "value": 1
+    },
+    {
+     "row": 4799,
+     "block": 74,
+     "page": 63,
+     "kind": "raw_bit_errors",
+     "value": 1
+    },
+    {
+     "row": 33859,
+     "block": 529,
+     "page": 3,
+     "kind": "raw_bit_errors",
+     "value": 1
+    },
+    {
+     "row": 40951,
+     "block": 639,
+     "page": 55,
+     "kind": "raw_bit_errors",
+     "value": 1
+    },
+    {
+     "row": 40953,
+     "block": 639,
+     "page": 57,
+     "kind": "raw_bit_errors",
+     "value": 1
+    },
+    {
+     "row": 41203,
+     "block": 643,
+     "page": 51,
+     "kind": "raw_bit_errors",
+     "value": 1
+    },
+    {
+     "row": 55470,
+     "block": 866,
+     "page": 46,
+     "kind": "raw_bit_errors",
+     "value": 1
+    },
+    {
+     "row": 55472,
+     "block": 866,
+     "page": 48,
+     "kind": "raw_bit_errors",
+     "value": 1
+    },
+    {
+     "row": 75942,
+     "block": 1186,
+     "page": 38,
+     "kind": "raw_bit_errors",
+     "value": 1
+    },
+    {
+     "row": 83318,
+     "block": 1301,
+     "page": 54,
+     "kind": "raw_bit_errors",
+     "value": 1
+    },
+    {
+     "row": 83320,
+     "block": 1301,
+     "page": 56,
+     "kind": "raw_bit_errors",
+     "value": 1
+    },
+    {
+     "row": 112449,
+     "block": 1757,
+     "page": 1,
+     "kind": "raw_bit_errors",
+     "value": 1
+    },
+    {
+     "row": 112712,
+     "block": 1761,
+     "page": 8,
+     "kind": "raw_bit_errors",
+     "value": 1
+    },
+    {
+     "row": 116404,
+     "block": 1818,
+     "page": 52,
+     "kind": "raw_bit_errors",
+     "value": 1
+    },
+    {
+     "row": 116406,
+     "block": 1818,
+     "page": 54,
+     "kind": "raw_bit_errors",
+     "value": 1
+    }
+   ]
+  },
+  {
+   "D": 256,
+   "NQ": 248,
+   "VPP": 16,
+   "pages": 130880,
+   "vectors_scored": 2094080,
+   "vectors_dropped": 0,
+   "seconds": 24.7672,
+   "MBps": 21.645,
+   "engine_busy_pct": 83.87,
+   "min_slack_cycles": 30,
+   "GMACps": 5.368,
+   "raw_err_bits": 37,
+   "pages_with_raw_errors": 37,
+   "tR_avg_us": 23.942549511002444,
+   "name": "hamming",
+   "mode": "hamming",
+   "read": "40ns",
+   "wall_s": 25.0,
+   "host_numpy_s": 11.4,
+   "topk_queries_mismatched": 0,
+   "hits": 1104,
+   "hits_expected": 1104,
+   "hits_match": true,
+   "example_q0": [
+    [
+     1131,
+     76277,
+     3
+    ],
+    [
+     1130,
+     3589,
+     1
+    ],
+    [
+     1129,
+     15769,
+     15
+    ]
+   ],
+   "raw_err_log": [
+    {
+     "row": 4736,
+     "block": 74,
+     "page": 0,
+     "kind": "raw_bit_errors",
+     "value": 1
+    },
+    {
+     "row": 4741,
+     "block": 74,
+     "page": 5,
+     "kind": "raw_bit_errors",
+     "value": 1
+    },
+    {
+     "row": 4742,
+     "block": 74,
+     "page": 6,
+     "kind": "raw_bit_errors",
+     "value": 1
+    },
+    {
+     "row": 4743,
+     "block": 74,
+     "page": 7,
+     "kind": "raw_bit_errors",
+     "value": 1
+    },
+    {
+     "row": 4745,
+     "block": 74,
+     "page": 9,
+     "kind": "raw_bit_errors",
+     "value": 1
+    },
+    {
+     "row": 4746,
+     "block": 74,
+     "page": 10,
+     "kind": "raw_bit_errors",
+     "value": 1
+    },
+    {
+     "row": 4747,
+     "block": 74,
+     "page": 11,
+     "kind": "raw_bit_errors",
+     "value": 1
+    },
+    {
+     "row": 4748,
+     "block": 74,
+     "page": 12,
+     "kind": "raw_bit_errors",
+     "value": 1
+    },
+    {
+     "row": 4753,
+     "block": 74,
+     "page": 17,
+     "kind": "raw_bit_errors",
+     "value": 1
+    },
+    {
+     "row": 4754,
+     "block": 74,
+     "page": 18,
+     "kind": "raw_bit_errors",
+     "value": 1
+    },
+    {
+     "row": 4755,
+     "block": 74,
+     "page": 19,
+     "kind": "raw_bit_errors",
+     "value": 1
+    },
+    {
+     "row": 4756,
+     "block": 74,
+     "page": 20,
+     "kind": "raw_bit_errors",
+     "value": 1
+    },
+    {
+     "row": 4760,
+     "block": 74,
+     "page": 24,
+     "kind": "raw_bit_errors",
+     "value": 1
+    },
+    {
+     "row": 4765,
+     "block": 74,
+     "page": 29,
+     "kind": "raw_bit_errors",
+     "value": 1
+    },
+    {
+     "row": 4766,
+     "block": 74,
+     "page": 30,
+     "kind": "raw_bit_errors",
+     "value": 1
+    },
+    {
+     "row": 4767,
+     "block": 74,
+     "page": 31,
+     "kind": "raw_bit_errors",
+     "value": 1
+    },
+    {
+     "row": 4770,
+     "block": 74,
+     "page": 34,
+     "kind": "raw_bit_errors",
+     "value": 1
+    },
+    {
+     "row": 4775,
+     "block": 74,
+     "page": 39,
+     "kind": "raw_bit_errors",
+     "value": 1
+    },
+    {
+     "row": 4779,
+     "block": 74,
+     "page": 43,
+     "kind": "raw_bit_errors",
+     "value": 1
+    },
+    {
+     "row": 4782,
+     "block": 74,
+     "page": 46,
+     "kind": "raw_bit_errors",
+     "value": 1
+    },
+    {
+     "row": 4787,
+     "block": 74,
+     "page": 51,
+     "kind": "raw_bit_errors",
+     "value": 1
+    },
+    {
+     "row": 4790,
+     "block": 74,
+     "page": 54,
+     "kind": "raw_bit_errors",
+     "value": 1
+    },
+    {
+     "row": 4794,
+     "block": 74,
+     "page": 58,
+     "kind": "raw_bit_errors",
+     "value": 1
+    },
+    {
+     "row": 4799,
+     "block": 74,
+     "page": 63,
+     "kind": "raw_bit_errors",
+     "value": 1
+    },
+    {
+     "row": 33859,
+     "block": 529,
+     "page": 3,
+     "kind": "raw_bit_errors",
+     "value": 1
+    },
+    {
+     "row": 40951,
+     "block": 639,
+     "page": 55,
+     "kind": "raw_bit_errors",
+     "value": 1
+    },
+    {
+     "row": 40953,
+     "block": 639,
+     "page": 57,
+     "kind": "raw_bit_errors",
+     "value": 1
+    },
+    {
+     "row": 41203,
+     "block": 643,
+     "page": 51,
+     "kind": "raw_bit_errors",
+     "value": 1
+    },
+    {
+     "row": 55470,
+     "block": 866,
+     "page": 46,
+     "kind": "raw_bit_errors",
+     "value": 1
+    },
+    {
+     "row": 55472,
+     "block": 866,
+     "page": 48,
+     "kind": "raw_bit_errors",
+     "value": 1
+    },
+    {
+     "row": 75942,
+     "block": 1186,
+     "page": 38,
+     "kind": "raw_bit_errors",
+     "value": 1
+    },
+    {
+     "row": 83318,
+     "block": 1301,
+     "page": 54,
+     "kind": "raw_bit_errors",
+     "value": 1
+    },
+    {
+     "row": 83320,
+     "block": 1301,
+     "page": 56,
+     "kind": "raw_bit_errors",
+     "value": 1
+    },
+    {
+     "row": 112449,
+     "block": 1757,
+     "page": 1,
+     "kind": "raw_bit_errors",
+     "value": 1
+    },
+    {
+     "row": 112712,
+     "block": 1761,
+     "page": 8,
+     "kind": "raw_bit_errors",
+     "value": 1
+    },
+    {
+     "row": 116404,
+     "block": 1818,
+     "page": 52,
+     "kind": "raw_bit_errors",
+     "value": 1
+    },
+    {
+     "row": 116406,
+     "block": 1818,
+     "page": 54,
+     "kind": "raw_bit_errors",
+     "value": 1
+    }
+   ]
+  },
+  {
+   "D": 128,
+   "NQ": 248,
+   "VPP": 32,
+   "pages": 130880,
+   "vectors_scored": 4188160,
+   "vectors_dropped": 0,
+   "seconds": 24.7671,
+   "MBps": 21.645,
+   "engine_busy_pct": 83.87,
+   "min_slack_cycles": 14,
+   "GMACps": 5.368,
+   "raw_err_bits": 37,
+   "pages_with_raw_errors": 37,
+   "tR_avg_us": 23.942496332518335,
+   "name": "dot128",
+   "mode": "dot",
+   "read": "40ns",
+   "wall_s": 25.0,
+   "host_numpy_s": 11.6,
+   "topk_queries_mismatched": 0,
+   "hits": 992,
+   "hits_expected": 992,
+   "hits_match": true,
+   "example_q0": [
+    [
+     275244,
+     52063,
+     16
+    ],
+    [
+     273437,
+     118836,
+     7
+    ],
+    [
+     272772,
+     62739,
+     30
+    ]
+   ],
+   "raw_err_log": [
+    {
+     "row": 4736,
+     "block": 74,
+     "page": 0,
+     "kind": "raw_bit_errors",
+     "value": 1
+    },
+    {
+     "row": 4741,
+     "block": 74,
+     "page": 5,
+     "kind": "raw_bit_errors",
+     "value": 1
+    },
+    {
+     "row": 4742,
+     "block": 74,
+     "page": 6,
+     "kind": "raw_bit_errors",
+     "value": 1
+    },
+    {
+     "row": 4743,
+     "block": 74,
+     "page": 7,
+     "kind": "raw_bit_errors",
+     "value": 1
+    },
+    {
+     "row": 4745,
+     "block": 74,
+     "page": 9,
+     "kind": "raw_bit_errors",
+     "value": 1
+    },
+    {
+     "row": 4746,
+     "block": 74,
+     "page": 10,
+     "kind": "raw_bit_errors",
+     "value": 1
+    },
+    {
+     "row": 4747,
+     "block": 74,
+     "page": 11,
+     "kind": "raw_bit_errors",
+     "value": 1
+    },
+    {
+     "row": 4748,
+     "block": 74,
+     "page": 12,
+     "kind": "raw_bit_errors",
+     "value": 1
+    },
+    {
+     "row": 4753,
+     "block": 74,
+     "page": 17,
+     "kind": "raw_bit_errors",
+     "value": 1
+    },
+    {
+     "row": 4754,
+     "block": 74,
+     "page": 18,
+     "kind": "raw_bit_errors",
+     "value": 1
+    },
+    {
+     "row": 4755,
+     "block": 74,
+     "page": 19,
+     "kind": "raw_bit_errors",
+     "value": 1
+    },
+    {
+     "row": 4756,
+     "block": 74,
+     "page": 20,
+     "kind": "raw_bit_errors",
+     "value": 1
+    },
+    {
+     "row": 4760,
+     "block": 74,
+     "page": 24,
+     "kind": "raw_bit_errors",
+     "value": 1
+    },
+    {
+     "row": 4765,
+     "block": 74,
+     "page": 29,
+     "kind": "raw_bit_errors",
+     "value": 1
+    },
+    {
+     "row": 4766,
+     "block": 74,
+     "page": 30,
+     "kind": "raw_bit_errors",
+     "value": 1
+    },
+    {
+     "row": 4767,
+     "block": 74,
+     "page": 31,
+     "kind": "raw_bit_errors",
+     "value": 1
+    },
+    {
+     "row": 4770,
+     "block": 74,
+     "page": 34,
+     "kind": "raw_bit_errors",
+     "value": 1
+    },
+    {
+     "row": 4775,
+     "block": 74,
+     "page": 39,
+     "kind": "raw_bit_errors",
+     "value": 1
+    },
+    {
+     "row": 4779,
+     "block": 74,
+     "page": 43,
+     "kind": "raw_bit_errors",
+     "value": 1
+    },
+    {
+     "row": 4782,
+     "block": 74,
+     "page": 46,
+     "kind": "raw_bit_errors",
+     "value": 1
+    },
+    {
+     "row": 4787,
+     "block": 74,
+     "page": 51,
+     "kind": "raw_bit_errors",
+     "value": 1
+    },
+    {
+     "row": 4790,
+     "block": 74,
+     "page": 54,
+     "kind": "raw_bit_errors",
+     "value": 1
+    },
+    {
+     "row": 4794,
+     "block": 74,
+     "page": 58,
+     "kind": "raw_bit_errors",
+     "value": 1
+    },
+    {
+     "row": 4799,
+     "block": 74,
+     "page": 63,
+     "kind": "raw_bit_errors",
+     "value": 1
+    },
+    {
+     "row": 33859,
+     "block": 529,
+     "page": 3,
+     "kind": "raw_bit_errors",
+     "value": 1
+    },
+    {
+     "row": 40951,
+     "block": 639,
+     "page": 55,
+     "kind": "raw_bit_errors",
+     "value": 1
+    },
+    {
+     "row": 40953,
+     "block": 639,
+     "page": 57,
+     "kind": "raw_bit_errors",
+     "value": 1
+    },
+    {
+     "row": 41203,
+     "block": 643,
+     "page": 51,
+     "kind": "raw_bit_errors",
+     "value": 1
+    },
+    {
+     "row": 55470,
+     "block": 866,
+     "page": 46,
+     "kind": "raw_bit_errors",
+     "value": 1
+    },
+    {
+     "row": 55472,
+     "block": 866,
+     "page": 48,
+     "kind": "raw_bit_errors",
+     "value": 1
+    },
+    {
+     "row": 75942,
+     "block": 1186,
+     "page": 38,
+     "kind": "raw_bit_errors",
+     "value": 1
+    },
+    {
+     "row": 83318,
+     "block": 1301,
+     "page": 54,
+     "kind": "raw_bit_errors",
+     "value": 1
+    },
+    {
+     "row": 83320,
+     "block": 1301,
+     "page": 56,
+     "kind": "raw_bit_errors",
+     "value": 1
+    },
+    {
+     "row": 112449,
+     "block": 1757,
+     "page": 1,
+     "kind": "raw_bit_errors",
+     "value": 1
+    },
+    {
+     "row": 112712,
+     "block": 1761,
+     "page": 8,
+     "kind": "raw_bit_errors",
+     "value": 1
+    },
+    {
+     "row": 116404,
+     "block": 1818,
+     "page": 52,
+     "kind": "raw_bit_errors",
+     "value": 1
+    },
+    {
+     "row": 116406,
+     "block": 1818,
+     "page": 54,
+     "kind": "raw_bit_errors",
+     "value": 1
+    }
+   ]
+  }
+ ]
+}

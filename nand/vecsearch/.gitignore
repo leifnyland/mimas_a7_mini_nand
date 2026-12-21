@@ -1,0 +1,6 @@
+sim/*.hex
+sim/out*.txt
+sim/expected.json
+sim/*.vvp
+__pycache__/
+sim/__pycache__/

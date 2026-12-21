@@ -53,7 +53,7 @@ def page(pdf, n, title, kicker, figs):
     return fig
 
 
-def tile(fig, x, y, w, h, value, unit, label, sub=None):
+def tile(fig, x, y, w, h, value, unit, label, sub=None, note=None):
     fig.patches.append(FancyBboxPatch((x, y), w, h, boxstyle="round,pad=0,rounding_size=0.008",
                                       transform=fig.transFigure, fc=TILE, ec="none"))
     fig.text(x + 0.014, y + h - 0.022, label, fontsize=7.5, color=INK2, va="top")
@@ -63,6 +63,8 @@ def tile(fig, x, y, w, h, value, unit, label, sub=None):
     fig.text(bb.x1 + 0.005, y + h * 0.36, unit, fontsize=9, color=INK2, va="baseline")
     if sub:
         fig.text(x + 0.014, y + 0.012, sub, fontsize=6.8, color=INK2, va="bottom")
+    if note:
+        fig.text(x + w - 0.012, y + h - 0.022, note, fontsize=6.5, color=INK3, style="italic", va="top", ha="right")
 
 
 def table(fig, x, y_top, widths, rows, header=True, size=8, lh=0.0215, colors=None, align=None):
@@ -126,10 +128,25 @@ ecc = {c: J("ecc_hw_results_%s.json" % c) for c in ("chip1", "chip2")}
 scr = {c: J("scramble_results_%s.json" % c) for c in ("chip1", "chip2")}
 sweep = J("sweep_results.json")
 glitch = J("glitch_chip2.json")
+idle = J("idle_recheck_chip2.json")              # chip 2 worn blocks re-read after 3 days powered off
+reread = [J("wear_reread_%s_chip2.json" % k) for k in ("100mhz", "200mhz")]
+VS = os.path.join(D, "..", "vecsearch")
+vs_full = json.load(open(os.path.join(VS, "bench_full_chip2.json")))
+vs_sweep = json.load(open(os.path.join(VS, "bench_sweep_chip2.json")))
+read40 = vs_full["runs"][0]["MBps"]                       # 4096-byte data area per page, 40 ns, whole chip
+pages40 = sum(r["pages"] for r in vs_full["runs"]) + sum(p["pages"] for p in vs_sweep["points"] if p["read"] == "40ns")
+# 200 MHz FPGA clock (5 ns steps), chip 2
+vs2_full = json.load(open(os.path.join(VS, "full_v2_chip2.json")))
+vs2_tim = json.load(open(os.path.join(VS, "timing_v2_chip2.json")))
+vs2_lim = json.load(open(os.path.join(VS, "timing_limits_chip2.json")))
+read25 = vs2_full["runs"][0]["MBps"]                      # whole chip, 25 ns, user data
+pages25 = 130880 * len(vs2_full["runs"]) + sum(c["scan_pages"] for c in vs2_tim["read_confirm"] if c["tRC_ns"] == 25)
+write15 = [w for w in vs2_tim["write"] if w["WL_ns"] == 10 and w["WH_ns"] == 5][0]["MBps"]   # one block
 PAGE_BITS = 4352 * 8
 BLOCK_BITS = 64 * PAGE_BITS
 
 ph = {p["name"]: p for p in fc1["phases"]}
+BOM_USD = 174      # Mimas A7 Mini + one NAND chip
 USER = 4096 / 4352   # fullchip.py counts all 4352 bytes of a page; report user data (4096) everywhere
 raw_read50 = ph["read-check all (fast)"]["MBps"] * USER
 raw_read100 = ph["read-check all (safe)"]["MBps"] * USER
@@ -191,6 +208,10 @@ for c in dist:
 worn, worst = np.array(worn, float), np.array(worst, float)
 fresh_max = max(0 if is_glitch(r) else r["err_bits"] for c in dist for r in dist[c]["blocks"]["300"])
 i1M = reads.index(1000000)
+idle_before = np.mean([dist["chip2"]["blocks"][b][-1]["err_bits"] for b in ("100", "101")])
+idle_after = np.mean([idle[b]["now_bits"] for b in ("100", "101")])
+idle_leak = sum(idle[b]["zero_to_one"] for b in ("100", "101"))
+reread_n = sum(v["reads"] for r in reread for v in r.values())
 
 # ---------- build ----------
 figs = []
@@ -203,8 +224,9 @@ y = para(f, ML, y, "FORESEE FSNS8B004G NAND flash (512 MB) driven directly by a 
 y -= 0.015
 tw, th, gap = (CW - 3 * 0.012) / 4, 0.088, 0.012
 tiles = [
-    ("%.1f" % raw_read50, "MB/s", "Read speed", "%.1f MB/s with error correction" % ecc_read50),
-    ("%.2f" % raw_prog, "MB/s", "Write speed", "%.2f MB/s with error correction" % ecc_prog50),
+    ("%.1f" % read25, "MB/s", "Read speed", "chip 2, 25 ns per byte (was %.1f at 40 ns)" % read40,
+     "%.2f GB/s per $1k" % (read25 / 1000 / (BOM_USD / 1000))),
+    ("%.1f" % write15, "MB/s", "Write speed", "chip 2, 15 ns per byte (was %.1f at 30 ns)" % raw_prog),
     ("%.1f" % erase_s, "s", "Erase the whole chip", "%.2f ms per block" % (tBERS0 / 1000)),
     ("0", "bits", "Errors left after correction", "%d wrong bits found and fixed" % sum(wc_bits)),
     ("100k", "cycles", "Wear test: erase + write", "0 failed operations"),
@@ -220,8 +242,8 @@ y -= 2 * th + gap + 0.04
 y = section(f, y, "Tests run")
 rows = [("Test", "What it checks", "Chip 1", "Chip 2"),
         ("Bad-block scan", "factory-marked bad blocks, all 2048 blocks", "0 bad", "0 bad"),
-        ("Whole chip", "erase, write and read back every page", "pass", "pass*"),
-        ("Bus timing sweep", "fastest wire timing that reads and writes correctly", "50 / 30 ns", "100 ns*"),
+        ("Whole chip", "erase, write and read back every page", "pass", "pass"),
+        ("Bus timing sweep", "fastest wire timing that reads and writes correctly", "50 / 30 ns", "25 / 15 ns*"),
         ("Wear (endurance)", "100 000 erase + write cycles on two blocks", "0 fails", "0 fails"),
         ("Error correction (ECC)", "fixes 1-8 wrong bits per 512 B, flags more", "pass", "pass"),
         ("Scrambler", "stored cells are ~half 0s, half 1s for any data", "pass", "pass"),
@@ -230,7 +252,8 @@ rows = [("Test", "What it checks", "Chip 1", "Chip 2"),
 okc = lambda i, j, c: GOOD if c in ("pass", "0 fails", "0 bad") else INK
 y = table(f, ML, y, [0.21, 0.42, 0.115, 0.115], rows, colors=okc, align="llrr")
 y -= 0.012
-y = para(f, ML, y, "* Chip 2 drops ~1 byte per 3200 pages at 50 ns (wiring, page 5), so it was tested at 100 ns.",
+y = para(f, ML, y, "* With the FPGA clock raised from 100 to 200 MHz (timing in 5 ns steps). Reads: RE# low 10 ns, byte taken "
+         "30 ns after RE# falls. 20 ns reads and 10 ns writes failed. RE# low 10 ns also stopped chip 2's dropped bytes (page 5).",
          size=7.5, color=INK2, width=125)
 y -= 0.02
 y = section(f, y, "How long the chip takes for each operation")
@@ -238,7 +261,7 @@ rows = [("", "New block", "After 100k cycles", "Change"),
         ("Read a page into the chip's buffer (tR)", "%.1f µs" % tR, "%.1f µs" % tR, "none"),
         ("Write (program) a page (tPROG)", "%.0f µs" % tPROG0, "%.0f µs" % end_tP, "%+.0f %%" % (100 * (end_tP / tPROG0 - 1))),
         ("Erase a block (tBERS)", "%.2f ms" % (tBERS0 / 1000), "%.2f ms" % end_tB, "%+.0f %%" % (100 * (end_tB * 1000 / tBERS0 - 1))),
-        ("Time per byte on the wires (read / write)", "50 / 30 ns", "", "chip minimum: 25 ns")]
+        ("Time per byte on the wires (read / write)", "25 / 15 ns", "", "chip minimum: 25 ns")]
 table(f, ML, y, [0.39, 0.13, 0.18, 0.15], rows)
 
 # ===== page 2: terms =====
@@ -266,7 +289,8 @@ terms = [
     ("Erase", "Sets a whole block to 1s; required before rewriting. Takes tBERS (~4-7 ms)."),
     ("Write (program)", "Stores data in an erased page. Takes tPROG (~0.4-0.5 ms per page)."),
     ("Read", "Chip loads a page into its buffer (tR, ~24 µs), then sends it byte by byte."),
-    ("Time per byte on the wires", "How long each byte takes between FPGA and chip; 50 ns = 20 MB/s max."),
+    ("Time per byte on the wires", "How long each byte takes between FPGA and chip; 25 ns = 40 MB/s max."),
+    ("RE# (read enable)", "Wire the FPGA pulses low to ask the chip for each byte."),
     ("Raw bit error", "A bit read back wrong, before correction."),
     ("ECC", "Check bytes per 512 B piece; fixes up to 8 wrong bits, reports more."),
     ("Scrambler", "Mixes data with a fixed pattern so cells hold ~half 0s, half 1s."),
@@ -282,23 +306,28 @@ for t, d in terms:
 # ===== page 3: speed =====
 f = page(None, 2, "Speed: how fast data moves to and from the chip", "Speed", figs)
 ax = f.add_axes([ML + 0.03, 0.585, CW * 0.43, 0.235])
-cats = ["Read\n50 ns", "Read\n100 ns", "Write\n50/30 ns", "Write\n100 ns"]
-rawv = [raw_read50, raw_read100, raw_prog, np.nan]
-eccv = [ecc_read50, ecc_read100, ecc_prog50, ecc_prog100]
+cats = ["Read\n25 ns", "Read\n50 ns", "Read\n100 ns", "Write\n15 ns", "Write\n30 ns", "Write\n100 ns"]
+rawv = [read25, raw_read50, raw_read100, write15, raw_prog, np.nan]
+eccv = [np.nan, ecc_read50, ecc_read100, np.nan, ecc_prog50, ecc_prog100]
 x = np.arange(len(cats)); bw = 0.36
 for xs, vals, col, lab in ((x - bw / 2 - 0.01, rawv, S1, "without error correction"),
                            (x + bw / 2 + 0.01, eccv, S2, "with ECC + scrambler")):
     ax.bar(xs, vals, bw, color=col, label=lab, zorder=2)
     for bx_, v in zip(xs, vals):
         if not np.isnan(v):
-            ax.text(bx_, v + 0.3, "%.1f" % v, ha="center", va="bottom", fontsize=7, color=INK)
-        elif col == S1:
-            ax.text(bx_ - 0.04, 0.4, "not\nmeasured", ha="center", va="bottom", fontsize=6.3, color=INK3)
-ax.set_xticks(x); ax.set_xticklabels(cats); ax.grid(axis="x", visible=False)
+            ax.text(bx_, v + 0.3, "%.1f" % v, ha="center", va="bottom", fontsize=6.5, color=INK)
+        else:
+            ax.text(bx_, 0.4, "not\nrun", ha="center", va="bottom", fontsize=6, color=INK3)
+ax.set_xticks(x); ax.set_xticklabels(cats, fontsize=7.5); ax.grid(axis="x", visible=False)
 ax.set_xlabel("operation and time per byte on the wires")
-ax.set_ylabel("speed (MB/s of user data)"); ax.set_ylim(0, 21)
+ax.set_ylabel("speed (MB/s of user data)"); ax.set_ylim(0, 38)
 ax.legend(loc="upper right")
-ax_title(ax, "Reads are ~2.7x faster than writes", "whole chip, user data only · error correction slows reads by ~35 %")
+ax.axvline(2.5, color=RULE, lw=0.9, zorder=1)
+ax.text(1.0, 36.2, "Reads", ha="center", fontsize=8, weight="bold", color=INK2)
+ax.text(4.0, 36.2, "Writes", ha="center", fontsize=8, weight="bold", color=INK2)
+ax.legend(loc="upper right", bbox_to_anchor=(1.0, 0.92))
+ax_title(ax, "Reading is ~%.1fx faster than writing" % (read25 / write15),
+         "fastest read %.1f MB/s vs fastest write %.1f MB/s · user data" % (read25, write15))
 
 ax = f.add_axes([ML + CW * 0.57, 0.585, CW * 0.43, 0.235])
 rs = {}
@@ -310,14 +339,27 @@ for t in tt:
     clean = rs[t][1] > 0
     ax.plot(t, rs[t][2], "o", ms=6.5, mfc=S1 if clean else "white", mec="white" if clean else S1,
             mew=1.5 if clean else 1.6, zorder=3, label=None)
-ax.plot([], [], "o", ms=6.5, mfc=S1, mec="white", label="reads correctly")
-ax.plot([], [], "o", ms=6.5, mfc="white", mec=S1, mew=1.6, label="always errors: too fast")
-ax.axvline(50, color=INK3, lw=0.8, ls=(0, (3, 3)), zorder=1)
-ax.text(51.5, 31, "chosen:\n50 ns", fontsize=7, color=INK2, va="top")
+# chip 2 at 200 MHz (5 ns steps): clean = at least one RE# setting with no errors (20 ns: 1 of 18, too marginal)
+r2 = {}
+for r in vs2_tim["read"]:
+    e = r2.setdefault(r["tRC_ns"], [0, r["MBps"]]); e[0] += r["err_bits"] == 0
+r2[20] = [0, vs2_lim["read20"][0]["MBps"]]
+t2 = sorted(r2)
+ax.plot(t2, [r2[t][1] for t in t2], color=S2, lw=2, zorder=2)
+for t in t2:
+    clean = r2[t][0] > 0
+    ax.plot(t, r2[t][1], "s", ms=5.5, mfc=S2 if clean else "white", mec="white" if clean else S2,
+            mew=1.5 if clean else 1.6, zorder=3)
+ax.plot([], [], "o", ms=6.5, mfc=S1, mec="white", label="chip 1, 100 MHz clock: reads correctly")
+ax.plot([], [], "s", ms=5.5, mfc=S2, mec="white", label="chip 2, 200 MHz clock: reads correctly")
+ax.plot([], [], "o", ms=6.5, mfc="white", mec=INK3, mew=1.6, label="errors: too fast")
+ax.axvline(25, color=INK3, lw=0.8, ls=(0, (3, 3)), zorder=1)
+ax.text(26.5, 8, "chosen:\n25 ns", fontsize=7, color=INK2, va="top")
 ax.set_xlabel("time per byte on the wires (ns), shorter = faster")
 ax.set_ylabel("read speed over the wires (MB/s)"); ax.set_ylim(0, 42)
 ax.legend(loc="upper right")
-ax_title(ax, "Shorter wire timing reads faster, until errors start", "chip 1 · below 40 ns every setting gave errors")
+ax_title(ax, "Shorter wire timing reads faster, until errors start",
+         "200 MHz clock: 5 ns steps · 25 ns needs RE# low 10 ns")
 
 # time breakdown
 ax = f.add_axes([ML + 0.13, 0.365, CW - 0.15, 0.12])
@@ -343,10 +385,10 @@ ax_title(ax, "Reads spend most time on the wires; writes wait for the chip",
 y = 0.215
 y = section(f, y, "What limits each operation")
 rows = [("Operation", "Limited by", "Measured", "Best possible on this setup"),
-        ("Read", "wire timing (signal quality)", "%.1f MB/s at 50 ns" % raw_read50, "~20.5 MB/s at 40 ns, unreliable"),
+        ("Read", "wire timing (signal quality)", "%.1f MB/s at 25 ns" % read25, "~36 MB/s at 20 ns with cleaner wiring"),
         ("Read with ECC", "FPGA copies, then corrects, one after the other", "%.1f MB/s" % ecc_read50,
          "estimate ~16 MB/s if overlapped"),
-        ("Write", "chip's internal write time (tPROG)", "%.2f MB/s" % raw_prog, "6.7 MB/s at 20 ns per byte"),
+        ("Write", "chip's internal write time (tPROG)", "%.1f MB/s at 15 ns" % write15, "8.5 MB/s if bytes took no time"),
         ("Erase", "chip's internal erase time (tBERS)", "%.1f s for the whole chip" % erase_s, "fixed by the chip"),
         ("Copy to the PC", "USB-JTAG cable", "1.7 MB/s", "not used for these tests")]
 table(f, ML, y, [0.14, 0.3, 0.175, 0.22], rows, size=7.6, align="llll")
@@ -376,14 +418,17 @@ for xx, v in zip(xi, m):
 ax.set_xticks(xi); ax.set_xticklabels([("%dk" % (c // 1000)) if c >= 1000 else str(c) for c in cps], fontsize=6.5)
 ax.set_xlabel("erase + write cycles completed")
 ax.set_ylabel("wrong bits per block"); ax.set_ylim(0, max(6, np.nanmax(m) + 1.2)); ax.grid(axis="x", visible=False)
-ax_title(ax, "Raw bit errors through the wear test", "before correction · one block = 2.2 M bits · average of 4 blocks")
+ax_title(ax, "Raw bit errors through the wear test", "before correction · one block = 2.2 M bits · average of 4 blocks · 2 spikes left out")
 yy = 0.265
 para(f, ML + CW * 0.63, yy, "What it shows", size=9.5, width=40)
 para(f, ML + CW * 0.63, yy - 0.022,
      "• 0 failed erases or writes in 400 000 cycles\n\n"
      "• %.1f wrong bits per block at 100k, all single bits; ECC fixes 8 per 512 B\n\n"
-     "• Erase %+.0f %% slower; chip 1 slowed after 60k, chip 2 stayed flat"
-     % (end_bits, 100 * (end_tB * 1000 / tBERS0 - 1)), size=7.8, color=INK2, width=40)
+     "• Erase %+.0f %% slower; chip 1 slowed after 60k, chip 2 stayed flat\n\n"
+     "• Left out: 2 chip 2 readings with one page at 12-16k wrong bits (10k, 80k). "
+     "%s later re-reads didn't repeat it; likely a dropped byte"
+     % (end_bits, 100 * (end_tB * 1000 / tBERS0 - 1), format(reread_n, ",").replace(",", "\u00a0")),
+     size=7.8, color=INK2, width=40)
 
 # ===== page 5: read disturb =====
 f = page(None, 4, "Read disturb: does reading one page damage its neighbours?", "Read disturb test", figs)
@@ -395,6 +440,9 @@ ax.fill_between(xs, np.maximum(lo, 0.8), hi, color=S1, alpha=0.15, lw=0, label="
 ax.plot(xs, np.maximum(mu, 0.8), "o-", color=S1, lw=2, ms=5, mec="white", mew=1, label="worn blocks (100k cycles), average")
 ax.set_xscale("log"); ax.set_yscale("log"); ax.set_ylim(0.8, 5000); plain_log(ax)
 ax.set_xlabel("times page 32 was read (log scale)"); ax.set_ylabel("wrong bits in the other 63 pages (log)")
+ax.plot([reads[-1]], [idle_after], "o", ms=6, mfc="white", mec=S2, mew=1.6, label="chip 2 worn blocks after 3 days powered off", zorder=5)
+ax.annotate("", (reads[-1], idle_after * 1.08), (reads[-1], idle_before * 0.92),
+            arrowprops=dict(arrowstyle="->", color=S2, lw=1))
 ax.legend(loc="upper left")
 ax.text(1.2e3, 1.25, "new blocks: 0 wrong bits at every point, up to 20 M reads", fontsize=7.5, color=S2, weight="bold")
 ax_title(ax, "Worn blocks collect errors from reads; new blocks don't", "raw bit errors before correction")
@@ -402,8 +450,11 @@ para(f, ML + CW * 0.65, 0.8, "What it shows", size=9.5, width=40)
 para(f, ML + CW * 0.65, 0.778,
      "• New blocks: 0 wrong bits after 20 M reads\n\n"
      "• Worn blocks: ~%.0f wrong bits at 1 M reads, ~%.0f at 20 M\n\n"
-     "• Chip 2 ~25 %% worse than chip 1"
-     % (np.nanmean(worn[:, i1M]), np.nanmean(worn[:, -1])), size=7.8, color=INK2, width=40)
+     "• Chip 2 ~25 %% worse than chip 1\n\n"
+     "• Errors partly heal at rest: after 3 days powered off, chip 2's worn blocks fell from ~%s to ~%s wrong bits. "
+     "All were extra charge (1 read as 0); %d bit leaked the other way, so stored data was not fading"
+     % (np.nanmean(worn[:, i1M]), np.nanmean(worn[:, -1]), format(round(idle_before, -2), ",.0f").replace(",", " "),
+        format(round(idle_after, -1), ",.0f").replace(",", " "), idle_leak), size=7.8, color=INK2, width=40)
 
 ax = f.add_axes([ML + 0.06, 0.13, CW * 0.54, 0.27])
 wv = worst[:, 1:]
@@ -462,14 +513,17 @@ y -= 0.29
 y = section(f, y, "Wiring quality: pages with a dropped byte")
 rows = [("Time per byte on the wires", "Chip 1", "Chip 2")]
 gl = list(glitch.items())
-rows += [("50 ns (used)", "0 of 524 000 pages", "%d of 3 200 pages" % gl[0][1][2]),
+rows += [("25 ns, RE# low 10 ns (used)", "not run", "0 of %s pages" % format(pages25, ",").replace(",", " ")),
+         ("40 ns, RE# low 10 ns", "not run", "0 of %s pages" % format(pages40, ",").replace(",", " ")),
+         ("50 ns, RE# low 20 ns", "0 of 524 000 pages", "%d of 3 200 pages" % gl[0][1][2]),
          ("60 ns", "not run", "%d of 3 200 (the same 5 pages every time)" % gl[1][1][2]),
          ("100 ns", "0 of 131 000 pages", "%d of 3 200 pages" % gl[2][1][2])]
-y = table(f, ML, y, [0.22, 0.26, 0.38], rows, size=7.8, align="lll",
+y = table(f, ML, y, [0.26, 0.22, 0.38], rows, size=7.8, align="lll",
           colors=lambda i, j, c: GOOD if c.startswith("0 ") else INK)
 y -= 0.01
 para(f, ML, y, "Cause: a 00 to FF step switches all 8 data wires at once; the noise makes the chip skip a byte. The 0.1 µF "
-     "supply capacitor is already fitted; next fixes: ~33 Ω series resistors on the data wires, shorter ground wires.",
+     "supply capacitor is already fitted. Holding RE# low for only 10 ns stopped it; ~33 Ω series resistors on the data "
+     "wires and shorter ground wires would add margin.",
      size=7.8, color=INK2, width=125)
 
 figs.append(figs.pop(1))   # terms page goes last
