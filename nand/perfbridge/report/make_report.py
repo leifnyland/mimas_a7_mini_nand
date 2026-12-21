@@ -490,7 +490,7 @@ y = para(f, ML, y, "Wrong bits were written on purpose, then read back through E
          "for any data." % (100 * min(r["stored_ones_frac"] for c in scr for r in scr[c]),
                             100 * max(r["stored_ones_frac"] for c in scr for r in scr[c])), size=7.8, color=INK2, width=125)
 y -= 0.02
-y = section(f, y, "How much of the FPGA it takes (Artix-7 XC7A35T)")
+y = section(f, y, "How is the FPGA used? (Artix-7 XC7A35T)")
 ax = f.add_axes([ML + 0.21, y - 0.225, CW * 0.36, 0.17])
 mods = [("Error correction (BCH)", 2819), ("Test statistics readout", 1604), ("NAND controller", 521),
         ("Timing counters", 272), ("Sequencer + block map", 197), ("Page buffer", 74), ("Command input", 33)]
